@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0e9f68b77a0ac203979a8d",
+    "id": "6b10515725bc2c9d83d025da",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/jA6U4E6Fm8iZwHnzIX6hmjkKq9NwZINt92iJ89HMwAU/6b0e9f68b77a0ac203979a8d.json",
-    "markdown_endpoint": "https://serpapi.com/searches/jA6U4E6Fm8iZwHnzIX6hmjkKq9NwZINt92iJ89HMwAU/6b0e9f68b77a0ac203979a8d.md",
-    "created_at": "2026-12-01 10:20:24 UTC",
-    "processed_at": "2026-12-01 10:20:24 UTC",
+    "json_endpoint": "https://serpapi.com/searches/Za5eq88fm7nSWZWSfJgIBslCy98lZ0h66j5FPTThQFw/6b10515725bc2c9d83d025da.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Za5eq88fm7nSWZWSfJgIBslCy98lZ0h66j5FPTThQFw/6b10515725bc2c9d83d025da.md",
+    "created_at": "2026-12-02 17:11:51 UTC",
+    "processed_at": "2026-12-02 17:11:51 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/jA6U4E6Fm8iZwHnzIX6hmjkKq9NwZINt92iJ89HMwAU/6b0e9f68b77a0ac203979a8d.html",
-    "total_time_taken": 0.57
+    "raw_html_file": "https://serpapi.com/searches/Za5eq88fm7nSWZWSfJgIBslCy98lZ0h66j5FPTThQFw/6b10515725bc2c9d83d025da.html",
+    "total_time_taken": 1.42
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -392,7 +392,7 @@
       "author_id": "QwSzhgEAAAAJ",
       "affiliations": "Professor, Dept. Electrical Engineering, National Taiwan Normal University, Taipei, Taiwan",
       "email": "Verified email at ntnu.edu.tw",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=QwSzhgEAAAAJ&citpid=2"
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=QwSzhgEAAAAJ&citpid=5"
     },
     {
       "name": "Ching-Heng Cheng",
