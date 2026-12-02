@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1619,
-  "total_display": "1,619",
+  "total_pageviews": 1623,
+  "total_display": "1,623",
   "since": "Jan 5th 2026",
   "countries": 40,
   "locations": 140,
-  "uniques": 939,
+  "uniques": 940,
   "top": [
     {
       "code": "TW",
@@ -35,8 +35,8 @@
       "flag": "🇦🇺",
       "name": "Australia",
       "locations": 3,
-      "visits": 83,
-      "uniques": 83
+      "visits": 84,
+      "uniques": 84
     },
     {
       "code": "PT",
@@ -90,7 +90,7 @@
     {
       "c": "AU",
       "n": "Australia",
-      "v": 83
+      "v": 84
     },
     {
       "c": "PT",
@@ -273,5 +273,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
