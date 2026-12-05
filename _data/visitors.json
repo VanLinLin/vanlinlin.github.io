@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1635,
-  "total_display": "1,635",
+  "total_pageviews": 1640,
+  "total_display": "1,640",
   "since": "Jan 5th 2026",
   "countries": 40,
   "locations": 140,
-  "uniques": 943,
+  "uniques": 946,
   "top": [
     {
       "code": "TW",
@@ -19,8 +19,8 @@
       "flag": "🇺🇸",
       "name": "United States",
       "locations": 37,
-      "visits": 349,
-      "uniques": 261
+      "visits": 350,
+      "uniques": 262
     },
     {
       "code": "GB",
@@ -51,8 +51,8 @@
       "flag": "🇮🇪",
       "name": "Ireland",
       "locations": 1,
-      "visits": 21,
-      "uniques": 21
+      "visits": 22,
+      "uniques": 22
     },
     {
       "code": "KR",
@@ -63,11 +63,11 @@
       "uniques": 11
     },
     {
-      "code": "VN",
-      "flag": "🇻🇳",
-      "name": "Vietnam",
-      "locations": 8,
-      "visits": 11,
+      "code": "DE",
+      "flag": "🇩🇪",
+      "name": "Germany",
+      "locations": 4,
+      "visits": 12,
       "uniques": 11
     }
   ],
@@ -80,7 +80,7 @@
     {
       "c": "US",
       "n": "United States",
-      "v": 349
+      "v": 350
     },
     {
       "c": "GB",
@@ -100,12 +100,17 @@
     {
       "c": "IE",
       "n": "Ireland",
-      "v": 21
+      "v": 22
     },
     {
       "c": "KR",
       "n": "South Korea",
       "v": 14
+    },
+    {
+      "c": "DE",
+      "n": "Germany",
+      "v": 12
     },
     {
       "c": "VN",
@@ -115,11 +120,6 @@
     {
       "c": "JP",
       "n": "Japan",
-      "v": 11
-    },
-    {
-      "c": "DE",
-      "n": "Germany",
       "v": 11
     },
     {
@@ -273,5 +273,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
