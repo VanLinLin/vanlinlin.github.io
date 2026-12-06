@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b13823847526643fbefb2d0",
+    "id": "6b14ceb7ba7b051cfb4740f9",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/UryYgFpzzlh4cXL_0LGgGm5jmaOS9Jf-XWQdCjZ2GFo/6b13823847526643fbefb2d0.json",
-    "markdown_endpoint": "https://serpapi.com/searches/UryYgFpzzlh4cXL_0LGgGm5jmaOS9Jf-XWQdCjZ2GFo/6b13823847526643fbefb2d0.md",
-    "created_at": "2026-12-05 03:17:12 UTC",
-    "processed_at": "2026-12-05 03:17:12 UTC",
+    "json_endpoint": "https://serpapi.com/searches/tvpt2Y2yXyCI3hvgDyXRPka2W2AbGFj_Xya_YZ29cRk/6b14ceb7ba7b051cfb4740f9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tvpt2Y2yXyCI3hvgDyXRPka2W2AbGFj_Xya_YZ29cRk/6b14ceb7ba7b051cfb4740f9.md",
+    "created_at": "2026-12-06 02:55:51 UTC",
+    "processed_at": "2026-12-06 02:55:51 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/UryYgFpzzlh4cXL_0LGgGm5jmaOS9Jf-XWQdCjZ2GFo/6b13823847526643fbefb2d0.html",
-    "total_time_taken": 1.56
+    "raw_html_file": "https://serpapi.com/searches/tvpt2Y2yXyCI3hvgDyXRPka2W2AbGFj_Xya_YZ29cRk/6b14ceb7ba7b051cfb4740f9.html",
+    "total_time_taken": 0.55
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -76,7 +76,7 @@
       "authors": "Z Chen, K Liu, J Wang, X Yan, J Li, Z Zhang, J Gong, J Li, L Sun, X Liu, ...",
       "publication": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …, 2026",
       "cited_by": {
-        "value": 48,
+        "value": 49,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2563308900532835670,10028608956788078541",
         "serpapi_link": "https://serpapi.com/search.json?cites=2563308900532835670%2C10028608956788078541&engine=google_scholar&hl=en",
         "cites_id": "2563308900532835670,10028608956788078541"
@@ -174,7 +174,7 @@
       "authors": "CC Hsu, CM Lee, YF Lin, YS Chou, CY Jian, CH Tsai",
       "publication": "Proceedings of the 32nd ACM International Conference on Multimedia, 11464-11469, 2024",
       "cited_by": {
-        "value": 18,
+        "value": 19,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18307115968291267381",
         "serpapi_link": "https://serpapi.com/search.json?cites=18307115968291267381&engine=google_scholar&hl=en",
         "cites_id": "18307115968291267381"
@@ -202,7 +202,7 @@
       "authors": "YF Lin, CM Lee, CC Hsu",
       "publication": "ACMMM 2025, 2025",
       "cited_by": {
-        "value": 12,
+        "value": 13,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12099199047212617245",
         "serpapi_link": "https://serpapi.com/search.json?cites=12099199047212617245&engine=google_scholar&hl=en",
         "cites_id": "12099199047212617245"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 551,
-          "since_2021": 551
+          "all": 554,
+          "since_2021": 554
         }
       },
       {
@@ -357,7 +357,7 @@
       },
       {
         "year": 2026,
-        "citations": 271
+        "citations": 274
       }
     ]
   },
