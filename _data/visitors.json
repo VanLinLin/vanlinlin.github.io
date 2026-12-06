@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1640,
-  "total_display": "1,640",
+  "total_pageviews": 1643,
+  "total_display": "1,643",
   "since": "Jan 5th 2026",
   "countries": 40,
   "locations": 140,
-  "uniques": 946,
+  "uniques": 947,
   "top": [
     {
       "code": "TW",
@@ -113,6 +113,11 @@
       "v": 12
     },
     {
+      "c": "HK",
+      "n": "Hong Kong",
+      "v": 12
+    },
+    {
       "c": "VN",
       "n": "Vietnam",
       "v": 11
@@ -120,11 +125,6 @@
     {
       "c": "JP",
       "n": "Japan",
-      "v": 11
-    },
-    {
-      "c": "HK",
-      "n": "Hong Kong",
       "v": 11
     },
     {
@@ -273,5 +273,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
