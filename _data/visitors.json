@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1643,
-  "total_display": "1,643",
+  "total_pageviews": 1679,
+  "total_display": "1,679",
   "since": "Jan 5th 2026",
   "countries": 40,
   "locations": 140,
-  "uniques": 947,
+  "uniques": 949,
   "top": [
     {
       "code": "TW",
@@ -19,8 +19,8 @@
       "flag": "🇺🇸",
       "name": "United States",
       "locations": 37,
-      "visits": 350,
-      "uniques": 262
+      "visits": 351,
+      "uniques": 263
     },
     {
       "code": "GB",
@@ -47,6 +47,14 @@
       "uniques": 6
     },
     {
+      "code": "SG",
+      "flag": "🇸🇬",
+      "name": "Singapore",
+      "locations": 2,
+      "visits": 37,
+      "uniques": 9
+    },
+    {
       "code": "IE",
       "flag": "🇮🇪",
       "name": "Ireland",
@@ -61,14 +69,6 @@
       "locations": 3,
       "visits": 14,
       "uniques": 11
-    },
-    {
-      "code": "DE",
-      "flag": "🇩🇪",
-      "name": "Germany",
-      "locations": 4,
-      "visits": 12,
-      "uniques": 11
     }
   ],
   "all": [
@@ -80,7 +80,7 @@
     {
       "c": "US",
       "n": "United States",
-      "v": 350
+      "v": 351
     },
     {
       "c": "GB",
@@ -96,6 +96,11 @@
       "c": "PT",
       "n": "Portugal",
       "v": 74
+    },
+    {
+      "c": "SG",
+      "n": "Singapore",
+      "v": 37
     },
     {
       "c": "IE",
@@ -130,11 +135,6 @@
     {
       "c": "CA",
       "n": "Canada",
-      "v": 8
-    },
-    {
-      "c": "SG",
-      "n": "Singapore",
       "v": 8
     },
     {
@@ -273,5 +273,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
