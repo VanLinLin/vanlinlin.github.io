@@ -5,6 +5,10 @@
 #   hot:  (選填) true 的話會有醒目的高亮樣式
 # ============================================================
 
+- date: "2026.11.09"
+  text: "I received **2nd place** (Runner-up) in the **ICPR 2026 RARE-VISION** Video Capsule Endoscopy Event Detection Challenge."
+  hot: true
+
 - date: "2026.10.08"
   text: "My master's thesis (PriorSR) received the **Honorable Mention** of the **IET Taipei Local Network Master's Thesis Award**."
   hot: true

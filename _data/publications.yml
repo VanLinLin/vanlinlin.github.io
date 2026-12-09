@@ -20,6 +20,21 @@
 #     code:    GitHub Code 連結
 # ============================================================
 
+- title: "VISTA: Validation-Guided Integration of Spatial and Temporal Foundation Models with Anatomical Decoding for Rare-Pathology VCE Event Detection"
+  badge: "ICPR 2026 RARE-VISION"
+  topics: [perception]
+  summary: "Rare capsule-endoscopy pathologies are sparse and evaluated at the event level; VISTA fuses EndoFM-LV temporal cues and DINOv3 visual features with anatomy-aware temporal event decoding, placing 2nd in ICPR 2026 RARE-VISION (0.3726 mAP@0.5)."
+  media: images/VISTA_demo.mp4
+  poster: images/VISTA_demo_poster.jpg
+  authors: "Bo-Cheng Qiu, Fang-Ying Lin, Ming-Han Sun, **Yu-Fan Lin**, [Chia-Ming Lee](https://ming053l.github.io/), [Chih-Chung Hsu](https://cchsu.info/)"
+  keywords:
+    - Capsule Endoscopy
+    - Temporal Event Detection
+    - Medical Image
+  links:
+    arxiv: https://arxiv.org/abs/2605.22096
+    code: https://github.com/Joe1007/ICPR-2026-RARE-VISION-Challenge
+
 - title: "CANDLE: Illumination-Invariant Semantic Priors for Color Ambient Lighting Normalization"
   badge: "CVPRW 2026"
   topics: [restoration]

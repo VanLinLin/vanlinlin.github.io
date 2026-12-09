@@ -6,6 +6,11 @@
 #   tier: (選填) gold / silver / bronze → 決定獎盃圖示顏色;省略則顯示一般徽章
 # ============================================================
 
+- date: "2026.11"
+  text: "**Runner-up (2nd place)**, RARE-VISION Video Capsule Endoscopy Event Detection Challenge, International Conference on Pattern Recognition (ICPR)."
+  category: challenge
+  tier: silver
+
 - date: "2026.10"
   text: "**Master's Thesis Award (Honorable Mention)**, Thesis Awards, IET Taipei Local Network, for the thesis on scene-prior-guided single image shadow removal (PriorSR)."
   category: paper
