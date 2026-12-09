@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1693,
-  "total_display": "1,693",
+  "total_pageviews": 1710,
+  "total_display": "1,710",
   "since": "Jan 5th 2026",
   "countries": 41,
   "locations": 141,
-  "uniques": 954,
+  "uniques": 963,
   "top": [
     {
       "code": "TW",
@@ -19,8 +19,8 @@
       "flag": "🇺🇸",
       "name": "United States",
       "locations": 37,
-      "visits": 355,
-      "uniques": 266
+      "visits": 363,
+      "uniques": 273
     },
     {
       "code": "GB",
@@ -59,8 +59,8 @@
       "flag": "🇮🇪",
       "name": "Ireland",
       "locations": 1,
-      "visits": 22,
-      "uniques": 22
+      "visits": 23,
+      "uniques": 23
     },
     {
       "code": "KR",
@@ -80,7 +80,7 @@
     {
       "c": "US",
       "n": "United States",
-      "v": 355
+      "v": 363
     },
     {
       "c": "GB",
@@ -105,7 +105,7 @@
     {
       "c": "IE",
       "n": "Ireland",
-      "v": 22
+      "v": 23
     },
     {
       "c": "KR",
@@ -138,13 +138,13 @@
       "v": 8
     },
     {
-      "c": "FR",
-      "n": "France",
-      "v": 7
-    },
-    {
       "c": "IN",
       "n": "India",
+      "v": 8
+    },
+    {
+      "c": "FR",
+      "n": "France",
       "v": 7
     },
     {
@@ -278,5 +278,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
