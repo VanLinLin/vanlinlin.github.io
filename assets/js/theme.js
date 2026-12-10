@@ -27,6 +27,24 @@
     });
   }
 
+  /* ---------- Tailscale-only lab entry probe ---------- */
+  var labEntry = document.getElementById("lab-entry");
+  if (labEntry && typeof fetch === "function") {
+    var labCtrl = typeof AbortController === "function" ? new AbortController() : null;
+    var labTimer = labCtrl ? setTimeout(function () { labCtrl.abort(); }, 2000) : null;
+    fetch("https://van-desktop.tail7f087d.ts.net:8443/healthz", {
+      mode: "cors",
+      cache: "no-store",
+      signal: labCtrl ? labCtrl.signal : undefined
+    })
+      .then(function (res) { return res.ok ? res.text() : ""; })
+      .then(function (txt) {
+        if (txt && txt.trim() === "ok") labEntry.removeAttribute("hidden");
+      })
+      .catch(function () { /* silent for non-Tailscale visitors */ })
+      .then(function () { if (labTimer) clearTimeout(labTimer); });
+  }
+
   /* ---------- Scroll reveal (staggered) ---------- */
   var revealEls = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
   if ("IntersectionObserver" in window && !reduceMotion) {

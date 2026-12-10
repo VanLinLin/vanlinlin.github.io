@@ -164,6 +164,29 @@ html[data-theme="dark"] {
 html[data-theme="dark"] .theme-toggle .fa-sun { display: inline-block; }
 html[data-theme="dark"] .theme-toggle .fa-moon { display: none; }
 
+/* Tailscale-only lab entry (hidden by default; revealed via JS /healthz probe) */
+.lab-entry {
+  position: fixed;
+  right: 18px;
+  bottom: 74px;
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 1rem;
+  text-decoration: none;
+  box-shadow: var(--card-shadow-hover);
+  transition: transform 0.2s ease, color 0.2s ease, background-color 0.3s ease;
+}
+.lab-entry[hidden] { display: none; }
+.lab-entry:hover { transform: scale(1.1); color: var(--accent); text-decoration: none; }
+
 /* ---------- 4. Sidebar author profile ---------- */
 
 .author__avatar img {
