@@ -28,8 +28,8 @@
 
     var stages = [
       { id: 'controls', label: '1. Controls (50.0%)', indices: [0, 1, 2], note: 'Unsteered, neutral prompt, and RMS-matched random writes all stay at 50.0% chance.' },
-      { id: 'cfg', label: '2. Action Guidance / CFG (51.7–74.2%)', indices: [3, 4, 5, 7], note: 'Action-space CFG needs extra expert rollouts and a competing prompt to reach 74.2%.' },
-      { id: 'psg', label: '3. PSG (70.8–74.2%)', indices: [6, 8], note: 'Pathway-Separated Guidance uses noun-phrase masks and peaks at 74.2% (dev-tuned a=10).' },
+      { id: 'cfg', label: "2. Action Guidance / CFG (CoRL'26 · 51.7–74.2%)", indices: [3, 4, 5, 7], note: 'Action-space CFG needs extra expert rollouts and a competing prompt to reach 74.2%.' },
+      { id: 'psg', label: "3. PSG (arXiv'26 · 70.8–74.2%)", indices: [6, 8], note: 'Pathway-Separated Guidance uses noun-phrase masks and peaks at 74.2% (dev-tuned a=10).' },
       { id: 'ours', label: '4. WriteBack (Ours · 91.7%)', indices: [9], isOurs: true, note: 'WriteBack acts upstream in image K/V (no mask, no competing prompt), beating both by +17.5 pp (91.7% paired; 94.2% on fresh inits 70–79).' }
     ];
 
