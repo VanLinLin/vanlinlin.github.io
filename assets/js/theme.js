@@ -158,14 +158,15 @@
       .slice()
       .sort(function (a, b) { return a.year - b.year; })
       .slice(-12);
-    var w = Math.max(tile.clientWidth - 32, 80);
+    var w = 160;
     var h = 26;
+    var pad = 3;
     var max = 0;
     pts.forEach(function (p) { if (p.citations > max) max = p.citations; });
     if (max < 1) return;
-    var step = w / (pts.length - 1);
+    var step = (w - pad * 2) / (pts.length - 1);
     var coords = pts.map(function (p, i) {
-      return [i * step, h - 2 - (p.citations / max) * (h - 6)];
+      return [pad + i * step, h - 3 - (p.citations / max) * (h - 7)];
     });
     var line = coords.map(function (c) { return c[0].toFixed(1) + "," + c[1].toFixed(1); }).join(" ");
     var last = coords[coords.length - 1];
@@ -175,8 +176,7 @@
     wrap.className = "stat-tile__trend";
     wrap.title = "Citations per year (" + pts[0].year + "–" + pts[pts.length - 1].year + ")";
     var svg = document.createElementNS(svgns, "svg");
-    svg.setAttribute("width", w);
-    svg.setAttribute("height", h);
+    svg.setAttribute("viewBox", "0 0 " + w + " " + h);
     svg.setAttribute("aria-hidden", "true");
     var poly = document.createElementNS(svgns, "polyline");
     poly.setAttribute("points", line);

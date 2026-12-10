@@ -290,8 +290,16 @@ html, body { overflow-x: clip; }
 }
 .stat-tile__trend {
   display: block;
+  width: 100%;
   margin-top: 8px;
   line-height: 0;
+  overflow: hidden;
+}
+.stat-tile__trend svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 30px;
 }
 .spark-line {
   fill: none;
@@ -442,17 +450,16 @@ html, body { overflow-x: clip; }
   opacity: 0.55;
 }
 .pub-card__badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  padding: 3px 12px;
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 2px 11px;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.03em;
   color: #fff;
   background: var(--grad);
   border-radius: 999px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
 }
 
 .pub-card__body { min-width: 0; }

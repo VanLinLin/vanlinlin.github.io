@@ -20,6 +20,23 @@
 #     code:    GitHub Code 連結
 # ============================================================
 
+- title: "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back"
+  badge: "arXiv 2026"
+  topics: [robotics, multimodal]
+  selected: true
+  summary: "Frozen VLAs start toward a new instruction then drift back to training priors in closed loop; instruction write-back amplifies the frozen model's own instruction-minus-neutral image K/V difference at a fixed norm, lifting named-mug picks from 50.8% to 94.2% and doubling LIBERO-CF success (11.4% to 22.8%) without retraining."
+  media: images/WriteBack_demo.mp4
+  poster: images/WriteBack_demo_poster.jpg
+  authors: "**Yu-Fan Lin**, [Chih-Chung Hsu](https://cchsu.info/), [Xin Li](https://scholar.google.com/citations?user=gMBvzGoAAAAJ&hl=en), [Ming-Ching Chang](https://www.albany.edu/faculty/mchang2)"
+  keywords:
+    - Vision-Language-Action
+    - Training-Free Steering
+    - Robot Manipulation
+  links:
+    paper: https://arxiv.org/pdf/2612.14234
+    arxiv: https://arxiv.org/abs/2612.14234
+    project: https://vanlinlin.github.io/instruction-writeback/
+
 - title: "VISTA: Validation-Guided Integration of Spatial and Temporal Foundation Models with Anatomical Decoding for Rare-Pathology VCE Event Detection"
   badge: "ICPR 2026 RARE-VISION"
   topics: [perception]
@@ -88,7 +105,7 @@
   summary: "Gradient-based complexity misallocates bits in low-bit super-resolution models; FracQuant uses fractal dimension as a stable rank proxy for single-pass post-training quantization that matches QAT methods at W4A4 and W8A6."
   media: images/FracQuant_demo.mp4
   poster: images/FracQuant_demo_poster.jpg
-  authors: "[Chia-Ming Lee](https://ming053l.github.io/), **Yu-Fan Lin**, Wei-Hao Tsai, [Ming-Ching Chang](https://www.albany.edu/faculty/mchang2), Xin Li, [Chih-Chung Hsu](https://cchsu.info/)"
+  authors: "[Chia-Ming Lee](https://ming053l.github.io/), **Yu-Fan Lin**, Wei-Hao Tsai, [Ming-Ching Chang](https://www.albany.edu/faculty/mchang2), [Xin Li](https://scholar.google.com/citations?user=gMBvzGoAAAAJ&hl=en), [Chih-Chung Hsu](https://cchsu.info/)"
   keywords:
     - Network Quantization
     - Image Super-Resolution

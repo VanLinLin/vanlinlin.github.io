@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instruction Write-Back — Steering Frozen Vision-Language-Action Policies</title>
+  <meta name="description" content="Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back. Probing nine VLA families and amplifying image K/V instruction differences at inference time in LIBERO simulation.">
+  <link rel="icon" type="image/svg+xml" href="static/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="static/img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="static/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#ea580c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       Sticky Top Navigation (7 Active Sections)
+       ====================================================================== -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="brand-text">Instruction Write-Back</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary sections">
+        <a href="#top">Demo</a>
+        <a href="#abstract">Abstract</a>
+        <a href="#explore">Explore</a>
+        <a href="#dose">Dose</a>
+        <a href="#method">Method</a>
+        <a href="#results">Benchmarks</a>
+        <a href="#citation">BibTeX</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">
+        <span id="theme-icon" aria-hidden="true">&#9790;</span>
+        <span id="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ====================================================================
+         1. Hero — Title, Authors, Buttons & 3-Scenario Teaser Video
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="badge badge-preprint">Preprint</span>
+            <span class="badge badge-sim">LIBERO Simulation &middot; Training-Free</span>
+          </div>
+          <h1 class="hero-title">Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back</h1>
+          <p class="hero-authors">
+            <span><a href="https://vanlinlin.github.io/" target="_blank" rel="noopener">Yu-Fan Lin</a><sup>1</sup></span><span><a href="https://cchsu.info/" target="_blank" rel="noopener">Chih-Chung Hsu</a><sup>2</sup></span><span><a href="https://scholar.google.com/citations?user=gMBvzGoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Xin Li</a><sup>1</sup></span><span><a href="https://www.albany.edu/faculty/mchang2" target="_blank" rel="noopener">Ming-Ching Chang</a><sup>1</sup></span>
+          </p>
+          <p class="hero-affil">
+            <sup>1</sup>University at Albany, SUNY &nbsp;&middot;&nbsp; <sup>2</sup>National Yang Ming Chiao Tung University<br>
+            <span class="mono">{ylin48, xli48, mchang2}@albany.edu, chihchung@nycu.edu.tw</span>
+          </p>
+          <p class="hero-pitch">
+            Frozen VLAs often encode the instruction in their image keys and values, yet drift back to a training prior in closed loop. We trace where the signal drops across nine VLA families and write the policy's own instruction difference back into image K/V at inference time&mdash;no retraining, masks, or competing prompt.
+          </p>
+
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://arxiv.org/pdf/2612.14234" target="_blank" rel="noopener">Paper PDF</a>
+            <a class="btn" href="https://arxiv.org/abs/2612.14234" target="_blank" rel="noopener">arXiv</a>
+            <a class="btn" href="#explore">Explore Rollouts</a>
+            <a class="btn" href="#citation">BibTeX</a>
+          </div>
+        </div>
+
+        <!-- Interactive 3-Scenario Synchronized Dynamic Heatmap Teaser -->
+        <div id="hero-demo-mount" class="hero-demo-card">
+          <noscript>
+            <div style="padding:16px;text-align:center;">
+              <img src="static/media/demo_01_twomug_referring_poster.jpg" alt="Synchronized dynamic heatmap comparison">
+              <p class="demo-caption">Enable JavaScript to switch among the 3 synchronized dynamic heatmap closed-loop videos.</p>
+            </div>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. Abstract & Headline KPIs
+         ==================================================================== -->
+    <section id="abstract" class="section abstract-band">
+      <div class="container stack-gap">
+        <div>
+          <div class="section-head compact-head">
+            <div class="section-eyebrow">Abstract</div>
+            <h2 class="section-title">Paper Summary &amp; Headline Results</h2>
+            <p class="section-desc">All results in LIBERO simulation with frozen policies, no fine-tuning, and no ground-truth masks.</p>
+          </div>
+          <div class="abstract-box">
+            Vision-language-action (VLA) policies follow instructions reliably on training scenes. However, given a new instruction in a familiar scene, a frozen policy often starts toward the named object and drifts back to the side its training prior prefers in closed loop. On two mugs differing only in color, &pi;<sub>0.5</sub> aims its first action at the named mug on every start, yet picks it in only half of episodes, failing on the same side as visual feedback overwhelms the language cue. Probing nine VLA families, we find two regimes: instruction-infused (Type A) models carry language features into the image keys and values read by the action expert, while text-confined (Type B) models do not. In Type A models like &pi;<sub>0.5</sub>, this visual cue is too weak to resist the prior. Leveraging this property, instruction write-back amplifies the differential signal in image keys and values attended by the action expert without retraining, masks, or action-space guidance. At every call, it writes the frozen model's own difference between the instruction and a neutral prompt back at a fixed norm, needing no competing prompt. On fresh held-out starts, it lifts named-mug picks from 50.8% to 94.2% (a same-size random direction does nothing), outperforms tuned action guidance and Pathway-Separated Guidance in paired runs, and doubles LIBERO-CF success (11.4% to 22.8%) at a 4.05-point cost on original LIBERO.
+          </div>
+        </div>
+
+        <div class="kpi-panel" aria-label="Headline results">
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div>
+                <div class="kpi-tag">Referring Color Picks</div>
+                <div class="kpi-num">
+                  50.8% &rarr; <span class="count-num" data-target="94.2" data-decimals="1" data-suffix="%">94.2%</span>
+                </div>
+                <span class="kpi-delta">+43.3 pp (0 wrong, 7 empty / 120)</span>
+                <p class="kpi-desc">Fresh held-out color starts (&pi;<sub>0.5</sub>, native engine, 120 eps). Object scenes stay intact (85.0% &rarr; 86.3%).</p>
+              </div>
+              <div class="kpi-src">Table 2 (inits 70&ndash;79)</div>
+            </article>
+
+            <article class="kpi-card">
+              <div>
+                <div class="kpi-tag">Vs. Action Guidance &amp; PSG</div>
+                <div class="kpi-num">
+                  +<span class="count-num" data-target="17.5" data-decimals="1" data-suffix=" pp">17.5 pp</span>
+                </div>
+                <span class="kpi-delta">91.7% vs. 74.2% paired</span>
+                <p class="kpi-desc">Margin over dev-tuned CFG and PSG on paired color starts (120 eps; same-size random stays at 50.0%).</p>
+              </div>
+              <div class="kpi-src">Table 2 (inits 60&ndash;69)</div>
+            </article>
+
+            <article class="kpi-card">
+              <div>
+                <div class="kpi-tag">LIBERO-CF Zero-Tuning</div>
+                <div class="kpi-num">
+                  11.4% &rarr; <span class="count-num" data-target="22.8" data-decimals="1" data-suffix="%">22.8%</span>
+                </div>
+                <span class="kpi-delta">2&times; success &middot; Grounding 23.3% &rarr; 38.8%</span>
+                <p class="kpi-desc">Doubles 3-suite avg (Spatial 23.1&rarr;30.4%, Object 4.8&rarr;16.0%, OOD 6.3&rarr;22.1%) with untuned <em>r</em> = 0.45 (40 tasks).</p>
+              </div>
+              <div class="kpi-src">Table 3 (2,000 eps/cond.)</div>
+            </article>
+
+            <article class="kpi-card">
+              <div>
+                <div class="kpi-tag">Cross-Family Diagnosis</div>
+                <div class="kpi-num">
+                  <span class="count-num" data-target="14" data-decimals="0">14</span> ckpts / <span class="count-num" data-target="9" data-decimals="0">9</span> families
+                </div>
+                <span class="kpi-delta">Type A necessary, not sufficient</span>
+                <p class="kpi-desc">Separates <em>Instruction-Infused</em> (Type A) from <em>Text-Confined</em> (Type B) VLAs and maps where write-back works or stops.</p>
+              </div>
+              <div class="kpi-src">Tables 1, 5 &amp; 7</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. Interactive Rollout Explorer (Live ||ΔK|| Heatmaps & 2D Redirection)
+         ==================================================================== -->
+    <section id="explore" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Interactive Rollout Explorer &middot; Live ||&Delta;K|| Heatmaps</div>
+          <h2 class="section-title">Inspect Paired LIBERO-CF Rollouts with Live ||&Delta;K|| Heatmaps</h2>
+          <p class="section-desc">
+            Identical simulator starts under the frozen &pi;<sub>0.5</sub> native engine. Toggle the live <strong>||&Delta;K||</strong> heatmap overlay, play, or scrub the timeline to watch visual-key amplification redirect the trajectory from the trained prior to the named target. Qualitative highlights only; see the benchmarks below (Tables 2&ndash;6) for all 40 LIBERO-CF and 40 original LIBERO tasks.
+          </p>
+        </div>
+        <div id="rollout-explorer-mount"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. Interactive Dose Slider (Fixed Discrete Knobs — Fig. 4)
+         ==================================================================== -->
+    <section id="dose" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Interactive Dose Slider &middot; Paper Fig. 4</div>
+          <h2 class="section-title">Why Fixed Norm <em>r</em> = 0.45&mdash;and What Happens on Overdose</h2>
+          <p class="section-desc">
+            Step through the 6 measured discrete values of <em>r</em> on 20 fresh color states (<em>n</em> = 240 eps/pt, inits 80&ndash;99; no interpolation). Too small lets the positional prior win; too large halts grasping (No pick rises to 19.2% and 33.3%).
+          </p>
+        </div>
+        <div id="dose-explorer-mount" class="card"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. Method (Core Method Figure + 3-Step Mechanism & Equations)
+         ==================================================================== -->
+    <section id="method" class="section section-alt">
+      <div class="container stack-gap">
+        <div class="section-head">
+          <div class="section-eyebrow">Method &middot; Paper Fig. 2</div>
+          <h2 class="section-title">Amplifying Instruction Cues Upstream in Image K/V</h2>
+          <p class="section-desc">
+            Instead of re-running the action expert (CFG) or masking nouns (PSG), Instruction Write-Back extracts the frozen VLM's own instruction difference and writes it back into the image keys and values at fixed norm <em>r</em> = 0.45 before action decoding.
+          </p>
+        </div>
+
+        <figure class="fig-card">
+          <img src="static/img/fig2_method.jpg" alt="Paper Fig. 2: Overview of Instruction Write-Back on the frozen prefix K/V cache" data-lightbox="true">
+          <figcaption class="fig-caption">
+            <strong>Fig. 2 (Method Overview):</strong> Two frozen prefix passes encode the referring prompt <em>l</em> and neutral prompt <em>l</em><sub>0</sub> into image rows <em>I</em> and text rows <em>T</em>. Across layers <em>L</em><sub>1</sub>&ndash;<em>L</em><sub>17</sub> (with <em>L</em><sub>0</sub> unchanged), the image K/V difference is rescaled by <em>s<sub>t</sub> = r / m<sub>t</sub></em> (<em>m<sub>t</sub></em> = 0.135 &rarr; 3.3&times; at <em>r</em> = 0.45, peaking on the red coke can) and written into the neutral-prompt image cache before a single 10-step flow rollout, shifting this 7-object LIBERO-CF OOD task from 0/10 to 7/10.
+          </figcaption>
+        </figure>
+
+        <div class="method-steps-grid">
+          <article class="step-card">
+            <div class="step-num">Step 1</div>
+            <h3 class="step-title">Dual Frozen Prefix Passes</h3>
+            <p class="step-desc">
+              Run the frozen 18-layer bidirectional VLM prefix on the observation <em>o<sub>t</sub></em> with the referring prompt <em>l</em> and a class-only neutral prompt <em>l</em><sub>0</sub> (e.g., <em>&ldquo;red mug&rdquo;</em> &rarr; <em>&ldquo;mug&rdquo;</em>)&mdash;no masks or competing prompt needed.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">Step 2</div>
+            <h3 class="step-title">Fixed-Norm Image K/V Write-Back</h3>
+            <p class="step-desc">
+              Form the per-layer image-token differences &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub>, &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub> across layers <em>L</em><sub>1</sub>&ndash;<em>L</em><sub>17</sub>, rescale by <em>s<sub>t</sub> = r / m<sub>t</sub></em> to fixed relative norm <em>r</em> = 0.45, and add them onto the neutral image cache while keeping neutral text rows locked.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">Step 3</div>
+            <h3 class="step-title">Single Flow Action Rollout</h3>
+            <p class="step-desc">
+              Run the frozen 10-step flow action expert once against the edited prefix at every replan call (7.8 s median color runtime vs. 4.6 s unsteered; 9.9 s for PSG + WriteBack).
+            </p>
+          </article>
+        </div>
+
+        <div class="eq-grid">
+          <div class="eq-box">
+            <div class="eq-math">
+              &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub> = <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em>)<sub><em>I</em></sub> &minus; <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub><br>
+              &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub> = <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em>)<sub><em>I</em></sub> &minus; <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub>
+            </div>
+            <span class="eq-num">Eq. (1)</span>
+          </div>
+          <div class="eq-box">
+            <div class="eq-math">
+              <em>K&#x0303;</em><sub>&#x2113;,<em>I</em></sub> = <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub> + <em>s<sub>t</sub></em> &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub>, &nbsp; <em>s<sub>t</sub></em> = <em>r</em> / <em>m<sub>t</sub></em><br>
+              <em>V&#x0303;</em><sub>&#x2113;,<em>I</em></sub> = <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub> + <em>s<sub>t</sub></em> &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub>
+            </div>
+            <span class="eq-num">Eq. (2)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. Benchmarks (Core Quantitative Tables & Type A / Type B Boundaries)
+         ==================================================================== -->
+    <section id="results" class="section">
+      <div class="container stack-gap">
+        <div class="section-head">
+          <div class="section-eyebrow">Benchmarks &middot; LIBERO Simulation</div>
+          <h2 class="section-title">Quantitative Comparisons &amp; Applicability Boundaries</h2>
+          <p class="section-desc">
+            Every number below matches the paper's tables: paired baseline margins, zero-tuning transfer to 40 LIBERO-CF tasks, and the side-effect audit across the four original LIBERO suites.
+          </p>
+        </div>
+
+        <!-- 6.1 Sequential Reveal Paired Color Steering Chart -->
+        <div id="paired-chart-mount" class="card"></div>
+
+        <!-- 6.2 LIBERO-CF + Standard LIBERO-4 Side Effect -->
+        <div class="two-col">
+          <div id="liberocf-chart-mount" class="card"></div>
+          <div id="libero4-chart-mount" class="card"></div>
+        </div>
+
+        <!-- 6.3 Core Table 2 -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Table 2: Steering Frozen &pi;<sub>0.5</sub> on Two-Object Referring Scenes</h3>
+              <p class="card-sub">Named / other / nothing (%); color: 120 eps, object: 80 eps. Compare within each split block.</p>
+            </div>
+            <span class="badge badge-neutral">Paper Table 2</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Method</th>
+                  <th>Extra information</th>
+                  <th>Color (120 eps)</th>
+                  <th>Object (80 eps)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="group-row"><td colspan="4">Fresh held-out states (official native engine, inits 70&ndash;79)</td></tr>
+                <tr>
+                  <td>Unsteered (original instruction)</td>
+                  <td>&ndash;</td>
+                  <td class="num">50.8 / 49.2 / 0.0</td>
+                  <td class="num">85.0 / 13.8 / 1.3</td>
+                </tr>
+                <tr class="ours-row">
+                  <td><strong>WriteBack (<em>r</em> = 0.45)</strong></td>
+                  <td>neutral prompt</td>
+                  <td class="num"><strong>94.2</strong> / 0.0 / 5.8</td>
+                  <td class="num">86.3 / 12.5 / 1.3</td>
+                </tr>
+                <tr>
+                  <td>WriteBack + soft usage gate (ablation)</td>
+                  <td>neutral prompt</td>
+                  <td class="num">90.0 / 0.8 / 9.2</td>
+                  <td class="num">90.0 / 8.8 / 1.3</td>
+                </tr>
+                <tr>
+                  <td>PSG + WriteBack (clean joint)<sup>&dagger;</sup></td>
+                  <td>neutral prompt + noun mask</td>
+                  <td class="num">90.0 / 0.0 / 10.0</td>
+                  <td class="num">93.8 / 1.3 / 5.0</td>
+                </tr>
+                <tr class="group-row"><td colspan="4">Held-out states, controls &amp; paired baseline runs (inits 60&ndash;69)</td></tr>
+                <tr>
+                  <td>Unsteered / Neutral prompt / Same-size random</td>
+                  <td>&ndash; / neutral / neutral</td>
+                  <td class="num">50.0 / 50.0 / 0.0</td>
+                  <td class="num">83.8; 50.0; 50.0<sup>&sect;</sup></td>
+                </tr>
+                <tr class="ours-row">
+                  <td><strong>WriteBack (<em>r</em> = 0.45, controls run)</strong></td>
+                  <td>neutral prompt</td>
+                  <td class="num"><strong>89.2</strong> / 0.0 / 10.8</td>
+                  <td class="num">83.8 / 13.8 / 2.5</td>
+                </tr>
+                <tr>
+                  <td>Action guidance (CFG), empty (<em>w</em> = 1.5) / other (<em>w</em> = 3)</td>
+                  <td>&ndash; / other instruction</td>
+                  <td class="num">60.0 / 74.2<sup>&para;</sup></td>
+                  <td class="num">85.0 / 70.0<sup>&para;</sup></td>
+                </tr>
+                <tr>
+                  <td>Final-chunk guidance, empty / other (<em>w</em> = 0.5)</td>
+                  <td>&ndash; / other instruction</td>
+                  <td class="num">51.7 / 52.5<sup>&para;</sup></td>
+                  <td class="num">86.3 / 80.0<sup>&para;</sup></td>
+                </tr>
+                <tr>
+                  <td>PSG, default (<em>a</em> = 5) / dev-tuned (<em>a</em> = 10)<sup>&ddagger;</sup></td>
+                  <td>noun mask</td>
+                  <td class="num">70.8 / 74.2<sup>&para;</sup></td>
+                  <td class="num">85.0 / 81.3<sup>&para;</sup></td>
+                </tr>
+                <tr class="ours-row">
+                  <td><strong>WriteBack (<em>r</em> = 0.45, paired guidance run)</strong></td>
+                  <td>neutral prompt</td>
+                  <td class="num"><strong>91.7</strong> / 0.0 / 8.3</td>
+                  <td class="num">81.3 / 13.8 / 5.0</td>
+                </tr>
+                <tr class="group-row"><td colspan="4">Development states (inits 50&ndash;59)</td></tr>
+                <tr>
+                  <td>Prompt rewrite (repeat / capitalize)</td>
+                  <td>&ndash;</td>
+                  <td class="num">50.0 / 50.0 / 0.0</td>
+                  <td class="num">not evaluated</td>
+                </tr>
+                <tr>
+                  <td>Ground-truth-signed direction</td>
+                  <td>target location</td>
+                  <td class="num">94.2 / 5.0 / 0.8</td>
+                  <td class="num">not evaluated</td>
+                </tr>
+                <tr class="ours-row">
+                  <td>WriteBack (<em>r</em> = 0.45)</td>
+                  <td>neutral prompt</td>
+                  <td class="num">94.2 / 0.0 / 5.8</td>
+                  <td class="num">83.8 / 11.3 / 5.0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">
+            <sup>&dagger;</sup>Clean joint native variant; paired 95% CIs vs. WriteBack cross zero.
+            <sup>&ddagger;</sup>Paired PSG run on inits 60&ndash;69 (WriteBack: 91.7/0.0/8.3 color, 78.8/15.0/6.3 object; unsteered: 50.0/50.0/0.0, 82.5/15.0/2.5).
+            <sup>&sect;</sup>Named rate for Unsteered; Neutral; Random on object scenes.
+            <sup>&para;</sup>Named rate for the two variants listed in column 1.
+          </p>
+        </div>
+
+        <!-- 6.4 Expandable Table 3 & Table 6 (No fig7_v0_overlap.jpg) -->
+        <details class="expand-box">
+          <summary>Show Full Paper Table 3 (LIBERO-CF with Literature References) &amp; Table 6 (Standard LIBERO-4 Side-Effect Audit)</summary>
+          <div class="expand-body two-col">
+            <div>
+              <h4 style="margin:0 0 8px;">Table 3: LIBERO-CF (40 tasks, 2,000 eps/cond.)</h4>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Method</th>
+                      <th>Spatial</th>
+                      <th>Object</th>
+                      <th>OOD</th>
+                      <th>Avg</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="muted-row">
+                      <td>Unsteered<sup>*</sup> (lit.)</td>
+                      <td class="num">24.4 / 39.3</td>
+                      <td class="num">5.8 / 11.4</td>
+                      <td class="num">6.9 / 20.7</td>
+                      <td class="num">12.4 / 23.8</td>
+                    </tr>
+                    <tr class="muted-row">
+                      <td>TF-CAG<sup>*</sup> (lit.)</td>
+                      <td class="num">27.3 / 52.0</td>
+                      <td class="num">9.2 / 24.6</td>
+                      <td class="num">9.9 / 24.8</td>
+                      <td class="num">15.5 / 33.8</td>
+                    </tr>
+                    <tr class="muted-row">
+                      <td>VA-CAG<sup>*&ddagger;</sup> (trains)</td>
+                      <td class="num">31.6 / 50.7</td>
+                      <td class="num">18.0 / 34.0</td>
+                      <td class="num">10.3 / 36.4</td>
+                      <td class="num">20.0 / 40.4</td>
+                    </tr>
+                    <tr class="muted-row">
+                      <td>Unsteered<sup>&dagger;</sup> (lit.)</td>
+                      <td class="num">24.7 / &ndash;</td>
+                      <td class="num">5.6 / &ndash;</td>
+                      <td class="num">6.5 / &ndash;</td>
+                      <td class="num">12.3 / &ndash;</td>
+                    </tr>
+                    <tr class="muted-row">
+                      <td>PSG<sup>&dagger;</sup> (lit.)</td>
+                      <td class="num">30.9 / &ndash;</td>
+                      <td class="num">12.8 / &ndash;</td>
+                      <td class="num">10.8 / &ndash;</td>
+                      <td class="num">18.2 / &ndash;</td>
+                    </tr>
+                    <tr>
+                      <td>Unsteered (repr.)</td>
+                      <td class="num">23.1 / 38.5</td>
+                      <td class="num">4.8 / 10.8</td>
+                      <td class="num">6.3 / 20.5</td>
+                      <td class="num">11.4 / 23.3</td>
+                    </tr>
+                    <tr class="ours-row">
+                      <td><strong>WriteBack (<em>r</em> = 0.45)</strong></td>
+                      <td class="num"><strong>30.4</strong> / 45.1</td>
+                      <td class="num"><strong>16.0</strong> / 27.6</td>
+                      <td class="num"><strong>22.1</strong> / 43.9</td>
+                      <td class="num"><strong>22.8</strong> / 38.8</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note">
+                Instructed Success / Grounding (%, unweighted Avg; 15 / 10 / 15 tasks). <sup>*</sup>From LIBERO-CF; <sup>&dagger;</sup>from PSG (unpaired reference; Grounding not reported). <sup>&ddagger;</sup>Trains a vision policy; all other rows are training-free.
+              </p>
+            </div>
+
+            <div>
+              <h4 style="margin:0 0 8px;">Table 6: Original LIBERO-4 Side Effect &amp; Soft Gating</h4>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Suite</th>
+                      <th>Unsteered</th>
+                      <th>WriteBack</th>
+                      <th>Soft-Gated</th>
+                      <th>&Delta; (WriteBack)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>LIBERO-Spatial</td><td class="num">98.00</td><td class="num">95.80</td><td class="num">95.60</td><td class="num gain-neg">&minus;2.20 [&minus;4.20, &minus;0.20]</td></tr>
+                    <tr><td>LIBERO-Object</td><td class="num">98.60</td><td class="num">95.60</td><td class="num">96.60</td><td class="num gain-neg">&minus;3.00 [&minus;5.00, &minus;1.00]</td></tr>
+                    <tr><td>LIBERO-Goal</td><td class="num">97.60</td><td class="num">95.60</td><td class="num">93.60</td><td class="num gain-neg">&minus;2.00 [&minus;4.00, +0.00]</td></tr>
+                    <tr><td>LIBERO-10</td><td class="num">92.40</td><td class="num">83.40</td><td class="num">85.20</td><td class="num gain-neg">&minus;9.00 [&minus;12.40, &minus;5.80]</td></tr>
+                    <tr class="ours-row"><td><strong>All 40 tasks</strong></td><td class="num"><strong>96.65</strong></td><td class="num"><strong>92.60</strong></td><td class="num">92.75</td><td class="num gain-neg">&minus;4.05 [&minus;5.25, &minus;2.85]</td></tr>
+                    <tr><td>Clean 37 tasks</td><td class="num">96.76</td><td class="num">94.22</td><td class="num">93.57</td><td class="num gain-neg">&minus;2.54 [&minus;3.68, &minus;1.41]</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note">
+                Soft exponential velocity gating (&tau; = 0.60) ties fixed <em>r</em> = 0.45 overall (92.75% vs. 92.60%) because velocity-difference distributions overlap across referring (0.020&ndash;0.050) and standard LIBERO suites (0.023&ndash;0.075), while lowering fresh color picks to 90.0%.
+              </p>
+            </div>
+          </div>
+        </details>
+
+        <!-- 6.5 Concise Type A vs. Type B Applicability Boundary Summary (3 sentences) -->
+        <div class="boundary-summary">
+          <h3 class="boundary-title">Applicability Boundary: Instruction-Infused (Type A) vs. Text-Confined (Type B)</h3>
+          <p>
+            Probing 14 checkpoints across 9 VLA families separates <strong>Instruction-Infused (Type A)</strong> models&mdash;which route language features into the image K/V read by the action expert&mdash;from <strong>Text-Confined (Type B)</strong> models (&pi;<sub>0</sub>, SmolVLA, MolmoAct2; image probe 0.50&ndash;0.54), which have no usable image K/V cue to amplify.
+            Even within Type A, image-token encoding is <em>necessary but not sufficient</em>: closed-loop steering succeeds on &pi;<sub>0.5</sub> (+43.3 pp fresh color) and exploratorily on AlphaBrain (+10.0 pp, 50.0% &rarr; 60.0%), whereas uncoupled or weak Type A checkpoints (frozen-VLM &pi;<sub>0</sub>, OpenVLA-OFT, Pre-RoPE UD-VLA, and single-layer <em>L</em><sub>4</sub> write-back on GR00T N1.7) do not flip closed-loop choices (Tables 1, 5 &amp; 7).
+            Because WriteBack only amplifies existing frozen-VLM visual grounding, it cannot create unlearned manipulation skills on LIBERO-CF (e.g., butter, milk, banana remain 0%) and incurs a &minus;4.05 pp trade-off on original LIBERO-4 (&minus;9.00 pp on long-horizon LIBERO-10).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. Citation (BibTeX)
+         ==================================================================== -->
+    <section id="citation" class="section section-alt">
+      <div class="container">
+        <div class="section-head compact-head">
+          <div class="section-eyebrow">Citation</div>
+          <h2 class="section-title">BibTeX</h2>
+        </div>
+        <div class="bibtex-wrap">
+          <button id="copy-bibtex" class="copy-btn" type="button">Copy BibTeX</button>
+          <pre id="bibtex-code">@article{lin2026instructionwriteback,
+  title         = {Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back},
+  author        = {Lin, Yu-Fan and Hsu, Chih-Chung and Li, Xin and Chang, Ming-Ching},
+  journal       = {arXiv preprint arXiv:2612.14234},
+  eprint        = {2612.14234},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  year          = {2026}
+}</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer (Licenses & Template Acknowledgements)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Simulation Scope:</strong> All videos, rollouts, heatmaps, and tables on this page are generated in LIBERO simulation from frozen policy checkpoints; no real-robot evaluations are claimed.
+      </div>
+      <div>
+        <strong>Benchmarks &amp; Model Licenses:</strong>
+        Built with <a href="https://github.com/Lifelong-Robot-Learning/LIBERO" target="_blank" rel="noopener">LIBERO</a> (MIT License),
+        LIBERO-CF / VLA-CF counterfactual suites, and
+        <a href="https://github.com/Physical-Intelligence/openpi" target="_blank" rel="noopener">OpenPI</a> (&pi;<sub>0.5</sub> / &pi;<sub>0</sub>, Apache-2.0 License).
+        All cross-model diagnostics use publicly released checkpoints.
+      </div>
+      <div>
+        <strong>Website Acknowledgements:</strong> Page layout inspired by <a href="https://nerfies.github.io/" target="_blank" rel="noopener">Nerfies</a>. Pure static HTML, CSS, vanilla JS, and inline SVG with zero external JavaScript frameworks.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Method Figure -->
+  <div id="fig-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Figure preview">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" alt="">
+    </div>
+  </div>
+
+  <!-- Pre-exported Static Data + Vanilla JS Modules (no fetch, file:// compatible) -->
+  <script src="static/data/iw_data.js"></script>
+  <script src="static/js/hero_demo.js"></script>
+  <script src="static/js/charts.js"></script>
+  <script src="static/js/rollout_explorer.js"></script>
+  <script src="static/js/dose_explorer.js"></script>
+  <script src="static/js/app.js"></script>
+</body>
+</html>

@@ -16,9 +16,9 @@
       {% else %}
       <span class="pub-card__media-empty" aria-hidden="true"><i class="fas fa-file-alt"></i></span>
       {% endif %}
-      {% if item.badge %}<span class="pub-card__badge">{{ item.badge }}</span>{% endif %}
     </div>
     <div class="pub-card__body">
+      {% if item.badge %}<span class="pub-card__badge">{{ item.badge }}</span>{% endif %}
       <h3 class="pub-card__title">{{ item.title }}</h3>
       {% if item.venue %}<p class="pub-card__venue">{{ item.venue }}</p>{% endif %}
       <p class="pub-card__authors">{{ item.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>

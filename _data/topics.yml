@@ -3,6 +3,8 @@
 #   id:    寫在 publications.yml 每篇的 topics 清單裡
 #   label: 顯示文字
 # ============================================================
+- id: robotics
+  label: Robotics & VLA
 - id: restoration
   label: Image Restoration
 - id: hsi
