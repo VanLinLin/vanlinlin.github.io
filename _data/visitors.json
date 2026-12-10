@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1710,
-  "total_display": "1,710",
+  "total_pageviews": 1724,
+  "total_display": "1,724",
   "since": "Jan 5th 2026",
   "countries": 41,
   "locations": 141,
-  "uniques": 963,
+  "uniques": 964,
   "top": [
     {
       "code": "TW",
@@ -19,8 +19,8 @@
       "flag": "🇺🇸",
       "name": "United States",
       "locations": 37,
-      "visits": 363,
-      "uniques": 273
+      "visits": 364,
+      "uniques": 274
     },
     {
       "code": "GB",
@@ -80,7 +80,7 @@
     {
       "c": "US",
       "n": "United States",
-      "v": 363
+      "v": 364
     },
     {
       "c": "GB",
@@ -278,5 +278,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
