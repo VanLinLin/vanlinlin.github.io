@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1724,
-  "total_display": "1,724",
+  "total_pageviews": 1730,
+  "total_display": "1,730",
   "since": "Jan 5th 2026",
   "countries": 41,
   "locations": 141,
-  "uniques": 964,
+  "uniques": 966,
   "top": [
     {
       "code": "TW",
@@ -19,8 +19,8 @@
       "flag": "🇺🇸",
       "name": "United States",
       "locations": 37,
-      "visits": 364,
-      "uniques": 274
+      "visits": 365,
+      "uniques": 275
     },
     {
       "code": "GB",
@@ -51,8 +51,8 @@
       "flag": "🇸🇬",
       "name": "Singapore",
       "locations": 2,
-      "visits": 37,
-      "uniques": 9
+      "visits": 38,
+      "uniques": 10
     },
     {
       "code": "IE",
@@ -80,7 +80,7 @@
     {
       "c": "US",
       "n": "United States",
-      "v": 364
+      "v": 365
     },
     {
       "c": "GB",
@@ -100,7 +100,7 @@
     {
       "c": "SG",
       "n": "Singapore",
-      "v": 37
+      "v": 38
     },
     {
       "c": "IE",
@@ -278,5 +278,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
