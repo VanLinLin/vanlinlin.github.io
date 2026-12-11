@@ -292,6 +292,16 @@ html[data-theme="dark"] .top-nav {
   margin: 18px 0 22px;
 }
 
+.hero-copy .btn-row {
+  gap: 7px;
+}
+
+.hero-copy .btn {
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1472,6 +1482,13 @@ details.expand-box .expand-body {
   font-size: 1.02rem;
   line-height: 1.7;
   color: var(--text);
+}
+
+.math-cal {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .eq-num {

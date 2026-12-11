@@ -16,6 +16,7 @@
 #   links:    有哪個就填哪個,沒有就整個省略
 #     paper:   正式出版連結 (CVF / IEEE Xplore / ACM DL)
 #     arxiv:   arXiv 連結
+#     hf:      Hugging Face Paper 連結
 #     project: Project Page 連結
 #     code:    GitHub Code 連結
 # ============================================================
@@ -35,6 +36,7 @@
   links:
     paper: https://arxiv.org/pdf/2612.14234
     arxiv: https://arxiv.org/abs/2612.14234
+    hf: https://huggingface.co/papers/2612.14234
     project: https://vanlinlin.github.io/instruction-writeback/
 
 - title: "VISTA: Validation-Guided Integration of Spatial and Temporal Foundation Models with Anatomical Decoding for Rare-Pathology VCE Event Detection"

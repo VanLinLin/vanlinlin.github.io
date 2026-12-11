@@ -148,9 +148,9 @@
 
       function tick(now) {
         if (!playing) return;
-        var dt = now - lastTs;
+        var dt = Math.max(0, now - lastTs);
         lastTs = now;
-        progress = Math.min(1.0, progress + dt / durationMs);
+        progress = Math.max(0, Math.min(1.0, progress + dt / durationMs));
         renderFrameAndTraj();
         if (progress < 1.0) {
           rafId = requestAnimationFrame(tick);

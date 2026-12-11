@@ -6,6 +6,9 @@
   {% if include.links.arxiv %}
   <a class="btn-pill btn-pill--arxiv" href="{{ include.links.arxiv }}" target="_blank" rel="noopener"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
   {% endif %}
+  {% if include.links.hf %}
+  <a class="btn-pill btn-pill--hf" href="{{ include.links.hf }}" target="_blank" rel="noopener"><svg class="icon-hf" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.2 2 11.4c0 2.02.67 3.89 1.82 5.42-.19.55-.32 1.15-.32 1.78 0 1.88 1.48 3.4 3.3 3.4 1.12 0 2.11-.57 2.71-1.44.78.22 1.62.34 2.49.34s1.71-.12 2.49-.34c.6.87 1.59 1.44 2.71 1.44 1.82 0 3.3-1.52 3.3-3.4 0-.63-.13-1.23-.32-1.78A9.18 9.18 0 0 0 22 11.4C22 6.2 17.52 2 12 2zm-3.2 7.2c.88 0 1.6.72 1.6 1.6s-.72 1.6-1.6 1.6-1.6-.72-1.6-1.6.72-1.6 1.6-1.6zm6.4 0c.88 0 1.6.72 1.6 1.6s-.72 1.6-1.6 1.6-1.6-.72-1.6-1.6.72-1.6 1.6-1.6zM12 16.9c-1.85 0-3.44-1.08-4.12-2.62a.75.75 0 0 1 1.37-.61c.46 1.03 1.52 1.73 2.75 1.73s2.29-.7 2.75-1.73a.75.75 0 0 1 1.37.61c-.68 1.54-2.27 2.62-4.12 2.62z"/></svg> HF Paper</a>
+  {% endif %}
   {% if include.links.project %}
   <a class="btn-pill btn-pill--project" href="{{ include.links.project }}" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i> Project Page</a>
   {% endif %}

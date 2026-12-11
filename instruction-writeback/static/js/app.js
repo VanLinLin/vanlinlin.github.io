@@ -63,7 +63,7 @@
         var t0 = performance.now();
 
         function tick(now) {
-          var p = Math.min(1, (now - t0) / dur);
+          var p = Math.max(0, Math.min(1, (now - t0) / dur));
           var ease = 1 - Math.pow(1 - p, 3);
           el.textContent = (target * ease).toFixed(dec) + suffix;
           if (p < 1) requestAnimationFrame(tick);

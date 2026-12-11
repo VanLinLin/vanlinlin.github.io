@@ -68,6 +68,7 @@
           <div class="btn-row">
             <a class="btn btn-primary" href="https://arxiv.org/pdf/2612.14234" target="_blank" rel="noopener">Paper PDF</a>
             <a class="btn" href="https://arxiv.org/abs/2612.14234" target="_blank" rel="noopener">arXiv</a>
+            <a class="btn" href="https://huggingface.co/papers/2612.14234" target="_blank" rel="noopener">Hugging Face</a>
             <a class="btn" href="#explore">Explore Rollouts</a>
             <a class="btn" href="#citation">BibTeX</a>
           </div>
@@ -203,7 +204,7 @@
         <figure class="fig-card">
           <img src="static/img/fig2_method.jpg" alt="Paper Fig. 2: Overview of Instruction Write-Back on the frozen prefix K/V cache" data-lightbox="true">
           <figcaption class="fig-caption">
-            <strong>Fig. 2 (Method Overview):</strong> Two frozen prefix passes encode the referring prompt <em>l</em> and neutral prompt <em>l</em><sub>0</sub> into image rows <em>I</em> and text rows <em>T</em>. Across layers <em>L</em><sub>1</sub>&ndash;<em>L</em><sub>17</sub> (with <em>L</em><sub>0</sub> unchanged), the image K/V difference is rescaled by <em>s<sub>t</sub> = r / m<sub>t</sub></em> (<em>m<sub>t</sub></em> = 0.135 &rarr; 3.3&times; at <em>r</em> = 0.45, peaking on the red coke can) and written into the neutral-prompt image cache before a single 10-step flow rollout, shifting this 7-object LIBERO-CF OOD task from 0/10 to 7/10.
+            <strong>Fig. 2 (Method Overview):</strong> Two frozen prefix passes encode the referring prompt <em>l</em> and neutral prompt <em>l</em><sub>0</sub> into image rows <span class="math-cal">I</span> and text rows <span class="math-cal">T</span>. Across layers <em>L</em><sub>1</sub>&ndash;<em>L</em><sub>17</sub> (with <em>L</em><sub>0</sub> unchanged), the image K/V difference is rescaled by <em>s<sub>t</sub> = r / m<sub>t</sub></em> (<em>m<sub>t</sub></em> = 0.135 &rarr; 3.3&times; at <em>r</em> = 0.45, peaking on the red coke can) and written into the neutral-prompt image cache before a single 10-step flow rollout, shifting this 7-object LIBERO-CF OOD task from 0/10 to 7/10.
           </figcaption>
         </figure>
 
@@ -236,15 +237,15 @@
         <div class="eq-grid">
           <div class="eq-box">
             <div class="eq-math">
-              &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub> = <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em>)<sub><em>I</em></sub> &minus; <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub><br>
-              &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub> = <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em>)<sub><em>I</em></sub> &minus; <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub>
+              &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub> = <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em>)<sub><span class="math-cal">I</span></sub> &minus; <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><span class="math-cal">I</span></sub><br>
+              &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub> = <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em>)<sub><span class="math-cal">I</span></sub> &minus; <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><span class="math-cal">I</span></sub>
             </div>
             <span class="eq-num">Eq. (1)</span>
           </div>
           <div class="eq-box">
             <div class="eq-math">
-              <em>K&#x0303;</em><sub>&#x2113;,<em>I</em></sub> = <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub> + <em>s<sub>t</sub></em> &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub>, &nbsp; <em>s<sub>t</sub></em> = <em>r</em> / <em>m<sub>t</sub></em><br>
-              <em>V&#x0303;</em><sub>&#x2113;,<em>I</em></sub> = <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><em>I</em></sub> + <em>s<sub>t</sub></em> &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub>
+              <em>K&#x0303;</em><sub>&#x2113;,<span class="math-cal">I</span></sub> = <em>K</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><span class="math-cal">I</span></sub> + <em>s<sub>t</sub></em> &Delta;<sup><em>K</em></sup><sub>&#x2113;</sub>, &nbsp; <em>s<sub>t</sub></em> = <em>r</em> / <em>m<sub>t</sub></em><br>
+              <em>V&#x0303;</em><sub>&#x2113;,<span class="math-cal">I</span></sub> = <em>V</em><sub>&#x2113;</sub>(<em>o</em>, <em>l</em><sub>0</sub>)<sub><span class="math-cal">I</span></sub> + <em>s<sub>t</sub></em> &Delta;<sup><em>V</em></sup><sub>&#x2113;</sub>
             </div>
             <span class="eq-num">Eq. (2)</span>
           </div>
@@ -389,7 +390,7 @@
         <!-- 6.4 Expandable Table 3 & Table 6 (No fig7_v0_overlap.jpg) -->
         <details class="expand-box">
           <summary>Show Full Paper Table 3 (LIBERO-CF with Literature References) &amp; Table 6 (Standard LIBERO-4 Side-Effect Audit)</summary>
-          <div class="expand-body two-col">
+          <div class="expand-body stack-gap">
             <div>
               <h4 style="margin:0 0 8px;">Table 3: LIBERO-CF (40 tasks, 2,000 eps/cond.)</h4>
               <div class="table-wrap">
@@ -412,7 +413,7 @@
                       <td class="num">12.4 / 23.8</td>
                     </tr>
                     <tr class="muted-row">
-                      <td>TF-CAG (CoRL'26)<sup>*</sup> (lit.)</td>
+                      <td>TF-CAG (CoRL'26)<sup>*</sup></td>
                       <td class="num">27.3 / 52.0</td>
                       <td class="num">9.2 / 24.6</td>
                       <td class="num">9.9 / 24.8</td>
@@ -433,7 +434,7 @@
                       <td class="num">12.3 / &ndash;</td>
                     </tr>
                     <tr class="muted-row">
-                      <td>PSG (arXiv'26)<sup>&dagger;</sup> (lit.)</td>
+                      <td>PSG (arXiv'26)<sup>&dagger;</sup></td>
                       <td class="num">30.9 / &ndash;</td>
                       <td class="num">12.8 / &ndash;</td>
                       <td class="num">10.8 / &ndash;</td>
@@ -457,7 +458,7 @@
                 </table>
               </div>
               <p class="table-note">
-                Instructed Success / Grounding (%, unweighted Avg; 15 / 10 / 15 tasks). <sup>*</sup>From LIBERO-CF; <sup>&dagger;</sup>from PSG (unpaired reference; Grounding not reported). <sup>&ddagger;</sup>Trains a vision policy; all other rows are training-free.
+                Instructed Success / Grounding (%, unweighted Avg; 15 / 10 / 15 tasks). <sup>*</sup>From LIBERO-CF (CoRL'26); <sup>&dagger;</sup>from PSG (arXiv'26; unpaired reference, Grounding not reported). <sup>&ddagger;</sup>Trains a vision policy; all other rows are training-free.
               </p>
             </div>
 
@@ -518,10 +519,10 @@
   title         = {Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back},
   author        = {Lin, Yu-Fan and Hsu, Chih-Chung and Li, Xin and Chang, Ming-Ching},
   journal       = {arXiv preprint arXiv:2612.14234},
+  year          = {2026},
   eprint        = {2612.14234},
   archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  year          = {2026}
+  primaryClass  = {cs.CV}
 }</pre>
         </div>
       </div>
