@@ -52,6 +52,7 @@
     - Medical Image
   links:
     arxiv: https://arxiv.org/abs/2605.22096
+    hf: https://huggingface.co/papers/2605.22096
     code: https://github.com/Joe1007/ICPR-2026-RARE-VISION-Challenge
 
 - title: "CANDLE: Illumination-Invariant Semantic Priors for Color Ambient Lighting Normalization"
@@ -68,6 +69,7 @@
   links:
     paper: https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Jian_CANDLE_Illumination-Invariant_Semantic_Priors_for_Color_Ambient_Lighting_Normalization_CVPRW_2026_paper.html
     arxiv: https://arxiv.org/abs/2604.02785
+    hf: https://huggingface.co/papers/2604.02785
     code: https://github.com/ron941/CANDLE
 
 - title: "PhaSR: Generalized Image Shadow Removal with Physically Aligned Priors"
@@ -83,6 +85,7 @@
   links:
     paper: https://openaccess.thecvf.com/content/CVPR2026/html/Lee_PhaSR_Generalized_Image_Shadow_Removal_with_Physically_Aligned_Priors_CVPR_2026_paper.html
     arxiv: https://arxiv.org/abs/2601.17470
+    hf: https://huggingface.co/papers/2601.17470
     project: https://ming053l.github.io/PhaSR_github/
     code: https://github.com/ming053l/PhaSR
 
@@ -99,6 +102,7 @@
   links:
     paper: https://openaccess.thecvf.com/content/CVPR2026/html/Lee_ReflexSplit_Single_Image_Reflection_Separation_via_Layer_Fusion-Separation_CVPR_2026_paper.html
     arxiv: https://arxiv.org/abs/2601.17468
+    hf: https://huggingface.co/papers/2601.17468
     project: https://github.com/wuw2135/ReflexSplit
 
 - title: "FracQuant: Rank-Adaptive Image Super-Resolution Network Quantization via Fractal Complexity Assessment"
@@ -141,6 +145,7 @@
   links:
     paper: https://ieeexplore.ieee.org/document/11243145
     arxiv: https://arxiv.org/abs/2501.04665
+    hf: https://huggingface.co/papers/2501.04665
 
 - title: "Anchoring Trends: Mitigating Social Media Popularity Prediction Drift via Feature Clustering and Expansion"
   badge: "ACMMM 2025"
@@ -154,6 +159,7 @@
   links:
     paper: https://dl.acm.org/doi/10.1145/3746027.3763763
     arxiv: https://arxiv.org/abs/2507.19863
+    hf: https://huggingface.co/papers/2507.19863
 
 - title: "GTATrack: Winner Solution to SoccerTrack 2025 with Deep-EIoU and Global Tracklet Association"
   badge: "MMSports 2025"
@@ -168,6 +174,7 @@
   links:
     paper: https://dl.acm.org/doi/10.1145/3728423.3759416
     arxiv: https://arxiv.org/abs/2602.00484
+    hf: https://huggingface.co/papers/2602.00484
     code: https://github.com/ron941/GTATrack-STC2025
 
 - title: "DenseSR: Image Shadow Removal as Dense Prediction"
@@ -183,6 +190,7 @@
   links:
     paper: https://dl.acm.org/doi/10.1145/3746027.3755664
     arxiv: https://arxiv.org/abs/2507.16472
+    hf: https://huggingface.co/papers/2507.16472
     code: https://github.com/VanLinLin/DenseSR
 
 - title: "HSSDCT: Factorized Spatial-Spectral Correlation for Hyperspectral Image Fusion"
@@ -196,6 +204,7 @@
     - Efficient Hyperspectral Image Pansharpening
   links:
     arxiv: https://arxiv.org/abs/2602.00490
+    hf: https://huggingface.co/papers/2602.00490
     code: https://github.com/jemmyleee/HSSDCT
 
 - title: "S<sup>3</sup>RNet: Sparse Spatial-Spectral Representation with Hybrid Knowledge Distillation for Efficient Multispectral and Hyperspectral Image Fusion"
@@ -225,6 +234,7 @@
   links:
     paper: https://ieeexplore.ieee.org/document/11243541
     arxiv: https://arxiv.org/abs/2501.07953
+    hf: https://huggingface.co/papers/2501.07953
 
 - title: "PromptHSI: Universal Hyperspectral Image Restoration with Vision-Language Modulated Frequency Adaptation"
   badge: "TGRS 2026"
@@ -241,6 +251,7 @@
   links:
     paper: https://ieeexplore.ieee.org/document/11371358
     arxiv: https://arxiv.org/abs/2411.15922
+    hf: https://huggingface.co/papers/2411.15922
     code: https://github.com/chingheng0808/PromptHSI
 
 - title: "AuroraHSI: Degradation-agnostic Hyperspectral Image Fusion Transformer via Mask-guided Information Sharing and Compensation"
@@ -269,6 +280,7 @@
   links:
     paper: https://dl.acm.org/doi/10.1145/3664647.3689000
     arxiv: https://arxiv.org/abs/2407.00556
+    hf: https://huggingface.co/papers/2407.00556
 
 - title: "Divide and Conquer: Grounding a Bleeding Areas in Gastrointestinal Image with Two-Stage Model"
   badge: "arXiv 2024"
@@ -282,3 +294,4 @@
     - Medical Image
   links:
     arxiv: https://arxiv.org/abs/2412.16723
+    hf: https://huggingface.co/papers/2412.16723
