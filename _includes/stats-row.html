@@ -1,23 +1,65 @@
 {% comment %}
-  KPI tiles. Citations / h-index are filled live from the
-  Google-Scholar JSON (see fetch_google_scholar_stats.html);
-  the rest are counted from the _data files at build time.
+  Unified glass KPI strip. Citations / h-index / i10-index / yearly trend
+  are filled live from the Google-Scholar JSON (see fetch_google_scholar_stats.html);
+  publication & award breakdowns are counted from _data files at build time.
 {% endcomment %}
+{% assign pub_total = site.data.publications | size %}
+{% assign pub_selected = site.data.publications | where: "selected", true | size %}
+{% assign pub_first = 0 %}
+{% for p in site.data.publications %}
+  {% assign a_prefix = p.authors | strip | slice: 0, 14 %}
+  {% if a_prefix == "**Yu-Fan Lin**" %}
+    {% assign pub_first = pub_first | plus: 1 %}
+  {% endif %}
+{% endfor %}
+{% assign award_total = site.data.awards | size %}
+{% assign award_gold = site.data.awards | where: "tier", "gold" | size %}
+{% assign award_challenge = site.data.awards | where: "category", "challenge" | size %}
+
 <div class="stats-row reveal">
-  <div class="stat-tile">
-    <span class="stat-tile__value js-cit-count" data-live>–</span>
-    <span class="stat-tile__label">Total citations</span>
+  <a class="stat-tile stat-tile--citations" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer" aria-label="Total citations on Google Scholar">
+    <div class="stat-tile__main">
+      <div class="stat-tile__top">
+        <span class="stat-tile__value js-cit-count" data-live>–</span>
+        <div class="stat-tile__bars js-cit-bars" aria-hidden="true"></div>
+      </div>
+      <span class="stat-tile__label">Total citations</span>
+      <span class="stat-tile__sub">
+        <span class="stat-pill js-cit-delta" hidden></span>
+      </span>
+    </div>
+  </a>
+
+  <div class="stat-tile stat-tile--hindex js-hindex-tile">
+    <div class="stat-tile__main">
+      <div class="stat-tile__top">
+        <span class="stat-tile__value js-hindex" data-live>–</span>
+      </div>
+      <span class="stat-tile__label">h-index</span>
+      <span class="stat-tile__sub js-i10index">i10-index –</span>
+    </div>
+    <i class="fas fa-layer-group stat-tile__icon" aria-hidden="true"></i>
   </div>
-  <div class="stat-tile js-hindex-tile" hidden>
-    <span class="stat-tile__value js-hindex" data-live>–</span>
-    <span class="stat-tile__label">h-index</span>
-  </div>
-  <div class="stat-tile">
-    <span class="stat-tile__value js-count" data-count="{{ site.data.publications | size }}">0</span>
-    <span class="stat-tile__label">Publications</span>
-  </div>
-  <div class="stat-tile">
-    <span class="stat-tile__value js-count" data-count="{{ site.data.awards | size }}">0</span>
-    <span class="stat-tile__label">Honors &amp; awards</span>
-  </div>
+
+  <a class="stat-tile stat-tile--pubs" href="#-publications">
+    <div class="stat-tile__main">
+      <div class="stat-tile__top">
+        <span class="stat-tile__value js-count" data-count="{{ pub_total }}">0</span>
+      </div>
+      <span class="stat-tile__label">Publications</span>
+      <span class="stat-tile__sub">{{ pub_selected }} selected · {{ pub_first }} first-author</span>
+    </div>
+    <i class="fas fa-file-alt stat-tile__icon" aria-hidden="true"></i>
+  </a>
+
+  <a class="stat-tile stat-tile--awards" href="#-awards">
+    <div class="stat-tile__main">
+      <div class="stat-tile__top">
+        <span class="stat-tile__value js-count" data-count="{{ award_total }}">0</span>
+      </div>
+      <span class="stat-tile__label">Honors &amp; awards</span>
+      <span class="stat-tile__sub">{{ award_gold }} gold · {{ award_challenge }} challenges</span>
+    </div>
+    <i class="fas fa-trophy stat-tile__icon" aria-hidden="true"></i>
+  </a>
 </div>

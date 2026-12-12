@@ -125,8 +125,12 @@
       hTile.removeAttribute("hidden");
       countUp(hEl, parseInt(data.hindex, 10) || 0);
     }
+    var i10El = document.querySelector(".js-i10index");
+    if (i10El && typeof data.i10index !== "undefined") {
+      i10El.textContent = "i10-index " + fmt(parseInt(data.i10index, 10) || 0);
+    }
     renderCitationChips(data.articles || []);
-    renderCitationSpark(data.graph || []);
+    renderCitationBars(data.graph || []);
   });
 
   /* ---------- Per-paper "Cited by N" chips ---------- */
@@ -166,52 +170,49 @@
     );
   }
 
-  /* ---------- Citation trend sparkline (in the Total citations tile) ---------- */
-  function renderCitationSpark(graph) {
-    var cit = document.querySelector(".stats-row .js-cit-count");
-    if (!cit || graph.length < 2) return;
-    var tile = cit.closest ? cit.closest(".stat-tile") : null;
-    if (!tile || tile.querySelector(".stat-tile__trend")) return;
+  /* ---------- Citation yearly mini bar chart (in Total citations tile) ---------- */
+  function renderCitationBars(graph) {
+    if (!graph.length) return;
     var pts = graph
       .slice()
       .sort(function (a, b) { return a.year - b.year; })
-      .slice(-12);
-    var w = 160;
-    var h = 26;
-    var pad = 3;
+      .slice(-4);
+    if (!pts.length) return;
+
+    var latest = pts[pts.length - 1];
+    var deltaEl = document.querySelector(".js-cit-delta");
+    if (deltaEl && latest && typeof latest.citations !== "undefined") {
+      deltaEl.textContent = "+" + fmt(latest.citations) + " in " + latest.year;
+      deltaEl.removeAttribute("hidden");
+    }
+
     var max = 0;
     pts.forEach(function (p) { if (p.citations > max) max = p.citations; });
     if (max < 1) return;
-    var step = (w - pad * 2) / (pts.length - 1);
-    var coords = pts.map(function (p, i) {
-      return [pad + i * step, h - 3 - (p.citations / max) * (h - 7)];
+
+    var wrap = document.querySelector(".js-cit-bars");
+    if (!wrap || wrap.children.length) return;
+    pts.forEach(function (p, idx) {
+      var pct = Math.max(16, Math.round((p.citations / max) * 100));
+      var isPeak = idx === pts.length - 1;
+      var isMid = idx === pts.length - 2;
+      var col = document.createElement("span");
+      col.className = "stat-bar" + (isPeak ? " stat-bar--peak" : isMid ? " stat-bar--mid" : "");
+      var tip = p.year + ": " + fmt(p.citations);
+      col.setAttribute("data-tip", tip);
+      col.setAttribute("title", tip);
+
+      var track = document.createElement("span");
+      track.className = "stat-bar__track";
+
+      var fill = document.createElement("span");
+      fill.className = "stat-bar__fill";
+      fill.style.height = pct + "%";
+      track.appendChild(fill);
+      col.appendChild(track);
+
+      wrap.appendChild(col);
     });
-    var line = coords.map(function (c) { return c[0].toFixed(1) + "," + c[1].toFixed(1); }).join(" ");
-    var last = coords[coords.length - 1];
-    var prev = coords[coords.length - 2];
-    var svgns = "http://www.w3.org/2000/svg";
-    var wrap = document.createElement("span");
-    wrap.className = "stat-tile__trend";
-    wrap.title = "Citations per year (" + pts[0].year + "–" + pts[pts.length - 1].year + ")";
-    var svg = document.createElementNS(svgns, "svg");
-    svg.setAttribute("viewBox", "0 0 " + w + " " + h);
-    svg.setAttribute("aria-hidden", "true");
-    var poly = document.createElementNS(svgns, "polyline");
-    poly.setAttribute("points", line);
-    poly.setAttribute("class", "spark-line");
-    svg.appendChild(poly);
-    var seg = document.createElementNS(svgns, "polyline");
-    seg.setAttribute("points", prev[0].toFixed(1) + "," + prev[1].toFixed(1) + " " + last[0].toFixed(1) + "," + last[1].toFixed(1));
-    seg.setAttribute("class", "spark-line spark-line--accent");
-    svg.appendChild(seg);
-    var dot = document.createElementNS(svgns, "circle");
-    dot.setAttribute("cx", last[0].toFixed(1));
-    dot.setAttribute("cy", last[1].toFixed(1));
-    dot.setAttribute("r", "2.5");
-    dot.setAttribute("class", "spark-dot");
-    svg.appendChild(dot);
-    wrap.appendChild(svg);
-    tile.appendChild(wrap);
   }
 
   /* ---------- Card 3D tilt + cursor spotlight ---------- */
