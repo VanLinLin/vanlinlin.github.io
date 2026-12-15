@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1769,
-  "total_display": "1,769",
+  "total_pageviews": 1775,
+  "total_display": "1,775",
   "since": "Jan 5th 2026",
   "countries": 41,
   "locations": 141,
-  "uniques": 966,
+  "uniques": 968,
   "top": [
     {
       "code": "TW",
@@ -59,8 +59,8 @@
       "flag": "🇮🇪",
       "name": "Ireland",
       "locations": 1,
-      "visits": 23,
-      "uniques": 23
+      "visits": 25,
+      "uniques": 25
     },
     {
       "code": "KR",
@@ -105,7 +105,7 @@
     {
       "c": "IE",
       "n": "Ireland",
-      "v": 23
+      "v": 25
     },
     {
       "c": "KR",
@@ -278,5 +278,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
