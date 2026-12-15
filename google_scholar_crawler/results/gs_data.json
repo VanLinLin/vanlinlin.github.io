@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1fbb646114bd3b50f4df88",
+    "id": "6b216286ec900d76d4220ed2",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/GfTIGoDSrKRoN6gr0tgK5LhgxPxCAE11A8V1U-5pgwQ/6b1fbb646114bd3b50f4df88.json",
-    "markdown_endpoint": "https://serpapi.com/searches/GfTIGoDSrKRoN6gr0tgK5LhgxPxCAE11A8V1U-5pgwQ/6b1fbb646114bd3b50f4df88.md",
-    "created_at": "2026-12-14 09:48:20 UTC",
-    "processed_at": "2026-12-14 09:48:20 UTC",
+    "json_endpoint": "https://serpapi.com/searches/DRRTz3CPeqoZWTeqo8AV4jEoew2IAsjvHE3zVO9sKHs/6b216286ec900d76d4220ed2.json",
+    "markdown_endpoint": "https://serpapi.com/searches/DRRTz3CPeqoZWTeqo8AV4jEoew2IAsjvHE3zVO9sKHs/6b216286ec900d76d4220ed2.md",
+    "created_at": "2026-12-15 15:53:42 UTC",
+    "processed_at": "2026-12-15 15:53:42 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/GfTIGoDSrKRoN6gr0tgK5LhgxPxCAE11A8V1U-5pgwQ/6b1fbb646114bd3b50f4df88.html",
-    "total_time_taken": 3.04
+    "raw_html_file": "https://serpapi.com/searches/DRRTz3CPeqoZWTeqo8AV4jEoew2IAsjvHE3zVO9sKHs/6b216286ec900d76d4220ed2.html",
+    "total_time_taken": 3.38
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -216,7 +216,7 @@
       "authors": "CC Hsu, CM Lee, YF Lin, LW Kang",
       "publication": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2026",
       "cited_by": {
-        "value": 10,
+        "value": 11,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16769234913081667924,3102822500283588834",
         "serpapi_link": "https://serpapi.com/search.json?cites=16769234913081667924%2C3102822500283588834&engine=google_scholar&hl=en",
         "cites_id": "16769234913081667924,3102822500283588834"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 555,
-          "since_2021": 555
+          "all": 556,
+          "since_2021": 556
         }
       },
       {
@@ -353,11 +353,11 @@
       },
       {
         "year": 2025,
-        "citations": 164
+        "citations": 162
       },
       {
         "year": 2026,
-        "citations": 275
+        "citations": 278
       }
     ]
   },
