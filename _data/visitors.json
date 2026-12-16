@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1775,
-  "total_display": "1,775",
+  "total_pageviews": 1781,
+  "total_display": "1,781",
   "since": "Jan 5th 2026",
   "countries": 41,
-  "locations": 141,
-  "uniques": 968,
+  "locations": 142,
+  "uniques": 971,
   "top": [
     {
       "code": "TW",
@@ -18,9 +18,9 @@
       "code": "US",
       "flag": "🇺🇸",
       "name": "United States",
-      "locations": 37,
-      "visits": 365,
-      "uniques": 275
+      "locations": 38,
+      "visits": 367,
+      "uniques": 277
     },
     {
       "code": "GB",
@@ -35,8 +35,8 @@
       "flag": "🇦🇺",
       "name": "Australia",
       "locations": 3,
-      "visits": 84,
-      "uniques": 84
+      "visits": 85,
+      "uniques": 85
     },
     {
       "code": "PT",
@@ -80,7 +80,7 @@
     {
       "c": "US",
       "n": "United States",
-      "v": 365
+      "v": 367
     },
     {
       "c": "GB",
@@ -90,7 +90,7 @@
     {
       "c": "AU",
       "n": "Australia",
-      "v": 84
+      "v": 85
     },
     {
       "c": "PT",
@@ -278,5 +278,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
