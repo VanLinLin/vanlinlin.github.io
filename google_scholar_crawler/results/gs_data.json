@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b25d6e57f33ee1520ae8148",
+    "id": "6b272008e7a2a9104a1a4272",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/rNqVwmY0V1DAnydLcsXgSCh46iL-hD9qxuNItmojqJk/6b25d6e57f33ee1520ae8148.json",
-    "markdown_endpoint": "https://serpapi.com/searches/rNqVwmY0V1DAnydLcsXgSCh46iL-hD9qxuNItmojqJk/6b25d6e57f33ee1520ae8148.md",
-    "created_at": "2026-12-19 00:59:17 UTC",
-    "processed_at": "2026-12-19 00:59:17 UTC",
+    "json_endpoint": "https://serpapi.com/searches/VGNt9LQexYk89BYQSZzai9eULg19LViX73O7HscIzIw/6b272008e7a2a9104a1a4272.json",
+    "markdown_endpoint": "https://serpapi.com/searches/VGNt9LQexYk89BYQSZzai9eULg19LViX73O7HscIzIw/6b272008e7a2a9104a1a4272.md",
+    "created_at": "2026-12-20 00:23:36 UTC",
+    "processed_at": "2026-12-20 00:23:36 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/rNqVwmY0V1DAnydLcsXgSCh46iL-hD9qxuNItmojqJk/6b25d6e57f33ee1520ae8148.html",
-    "total_time_taken": 0.98
+    "raw_html_file": "https://serpapi.com/searches/VGNt9LQexYk89BYQSZzai9eULg19LViX73O7HscIzIw/6b272008e7a2a9104a1a4272.html",
+    "total_time_taken": 2.0
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -174,7 +174,7 @@
       "authors": "CC Hsu, CM Lee, YF Lin, YS Chou, CY Jian, CH Tsai",
       "publication": "Proceedings of the 32nd ACM International Conference on Multimedia, 11464-11469, 2024",
       "cited_by": {
-        "value": 20,
+        "value": 21,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18307115968291267381",
         "serpapi_link": "https://serpapi.com/search.json?cites=18307115968291267381&engine=google_scholar&hl=en",
         "cites_id": "18307115968291267381"
@@ -216,7 +216,7 @@
       "authors": "CC Hsu, CM Lee, YF Lin, LW Kang",
       "publication": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2026",
       "cited_by": {
-        "value": 11,
+        "value": 12,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16769234913081667924,3102822500283588834",
         "serpapi_link": "https://serpapi.com/search.json?cites=16769234913081667924%2C3102822500283588834&engine=google_scholar&hl=en",
         "cites_id": "16769234913081667924,3102822500283588834"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 556,
-          "since_2021": 556
+          "all": 560,
+          "since_2021": 560
         }
       },
       {
@@ -357,7 +357,7 @@
       },
       {
         "year": 2026,
-        "citations": 278
+        "citations": 282
       }
     ]
   },
@@ -395,15 +395,6 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=QwSzhgEAAAAJ&citpid=6"
     },
     {
-      "name": "Ching-Heng Cheng",
-      "link": "https://scholar.google.com/citations?user=2UmoEfcAAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=2UmoEfcAAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "2UmoEfcAAAAJ",
-      "affiliations": "National Cheng Kung University, M.S. student",
-      "email": "Verified email at gs.ncku.edu.tw",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=2UmoEfcAAAAJ&citpid=1"
-    },
-    {
       "name": "Fu-En Yang",
       "link": "https://scholar.google.com/citations?user=k6Iz9VoAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=k6Iz9VoAAAAJ&engine=google_scholar_author&hl=en",
@@ -411,6 +402,15 @@
       "affiliations": "Research Scientist, NVIDIA",
       "email": "Verified email at nvidia.com",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=k6Iz9VoAAAAJ&citpid=4"
+    },
+    {
+      "name": "Ching-Heng Cheng",
+      "link": "https://scholar.google.com/citations?user=2UmoEfcAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=2UmoEfcAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "2UmoEfcAAAAJ",
+      "affiliations": "National Cheng Kung University, M.S. student",
+      "email": "Verified email at gs.ncku.edu.tw",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=2UmoEfcAAAAJ&citpid=1"
     },
     {
       "name": "Yi-Shiuan Chou",
