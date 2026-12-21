@@ -21,12 +21,12 @@
     <div class="stat-tile__main">
       <div class="stat-tile__top">
         <span class="stat-tile__value js-cit-count" data-live>–</span>
-        <div class="stat-tile__bars js-cit-bars" aria-hidden="true"></div>
       </div>
       <span class="stat-tile__label">Total citations</span>
       <span class="stat-tile__sub">
         <span class="stat-pill js-cit-delta" hidden></span>
       </span>
+      <div class="stat-tile__bars js-cit-bars" aria-hidden="true"></div>
     </div>
   </a>
 
@@ -37,8 +37,8 @@
       </div>
       <span class="stat-tile__label">h-index</span>
       <span class="stat-tile__sub js-i10index">i10-index –</span>
+      <span class="stat-tile__icon" aria-hidden="true"><i class="fas fa-layer-group"></i></span>
     </div>
-    <i class="fas fa-layer-group stat-tile__icon" aria-hidden="true"></i>
   </div>
 
   <a class="stat-tile stat-tile--pubs" href="#-publications">
@@ -48,8 +48,8 @@
       </div>
       <span class="stat-tile__label">Publications</span>
       <span class="stat-tile__sub">{{ pub_selected }} selected · {{ pub_first }} first-author</span>
+      <span class="stat-tile__icon" aria-hidden="true"><i class="fas fa-file-alt"></i></span>
     </div>
-    <i class="fas fa-file-alt stat-tile__icon" aria-hidden="true"></i>
   </a>
 
   <a class="stat-tile stat-tile--awards" href="#-awards">
@@ -59,7 +59,7 @@
       </div>
       <span class="stat-tile__label">Honors &amp; awards</span>
       <span class="stat-tile__sub">{{ award_gold }} gold · {{ award_challenge }} challenges</span>
+      <span class="stat-tile__icon" aria-hidden="true"><i class="fas fa-trophy"></i></span>
     </div>
-    <i class="fas fa-trophy stat-tile__icon" aria-hidden="true"></i>
   </a>
 </div>

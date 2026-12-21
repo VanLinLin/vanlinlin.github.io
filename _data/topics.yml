@@ -5,6 +5,8 @@
 # ============================================================
 - id: robotics
   label: Robotics & VLA
+- id: medical
+  label: Medical & Pathology
 - id: restoration
   label: Image Restoration
 - id: hsi

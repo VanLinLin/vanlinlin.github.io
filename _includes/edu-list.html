@@ -2,7 +2,13 @@
 <div class="edu-list">
 {% for item in site.data.education %}
   <div class="edu-item reveal">
-    <span class="edu-item__icon" aria-hidden="true">🎓</span>
+    <span class="edu-item__icon{% if item.icon %} edu-item__icon--logo{% endif %}"{% unless item.icon %} aria-hidden="true"{% endunless %}>
+      {%- if item.icon -%}
+      <img src="{{ item.icon | relative_url }}" alt="{{ item.alt | default: item.school }}" loading="lazy" decoding="async">
+      {%- else -%}
+      🎓
+      {%- endif -%}
+    </span>
     <div class="edu-item__body">
       <span class="edu-item__degree">{{ item.degree }}</span>
       <span class="edu-item__school">{{ item.school }}</span>

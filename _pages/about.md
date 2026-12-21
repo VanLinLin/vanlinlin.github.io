@@ -63,10 +63,6 @@ I am also enthusiastic about exploring other cutting-edge fields in artificial i
 
 # 💼 Experience
 
-## 🔨 Projects
-
-{% include pub-cards.html data=site.data.research_projects %}
-
 ## 💰 Funded & Industry Projects
 
 {% include funded-list.html %}

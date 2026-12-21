@@ -41,7 +41,7 @@
 
 - title: "VISTA: Validation-Guided Integration of Spatial and Temporal Foundation Models with Anatomical Decoding for Rare-Pathology VCE Event Detection"
   badge: "ICPR 2026 RARE-VISION"
-  topics: [perception]
+  topics: [medical, perception]
   summary: "Rare capsule-endoscopy pathologies are sparse and evaluated at the event level; VISTA fuses EndoFM-LV temporal cues and DINOv3 visual features with anatomy-aware temporal event decoding, placing 2nd in ICPR 2026 RARE-VISION (0.3726 mAP@0.5)."
   media: images/VISTA_demo.mp4
   poster: images/VISTA_demo_poster.jpg
@@ -253,18 +253,6 @@
     arxiv: https://arxiv.org/abs/2411.15922
     hf: https://huggingface.co/papers/2411.15922
     code: https://github.com/chingheng0808/PromptHSI
-
-- title: "AuroraHSI: Degradation-agnostic Hyperspectral Image Fusion Transformer via Mask-guided Information Sharing and Compensation"
-  badge: "Submitted to TGRS"
-  topics: [hsi]
-  summary: "[DRAFT — from the title only] Hyperspectral image fusion that stays robust to unknown degradations through mask-guided information sharing and compensation."
-  media: images/AuroraHSI_demo.mp4
-  poster: images/AuroraHSI_demo_poster.jpg
-  authors: "[Chia-Ming Lee](https://ming053l.github.io/), Cheng-Jun Kang, Ching-Heng Cheng, **Yu-Fan Lin**, [Yi-Shiuan Chou](https://nelly0421.github.io/), [Chih-Chung Hsu](https://cchsu.info/), [Fu-En Yang](https://fuenyang1127.github.io/), [Yu-Chiang Frank Wang](https://vllab.ee.ntu.edu.tw/ycwang.html)"
-  keywords:
-    - Hyperspectral Image Restoration
-    - Robust Hyperspectral Image Fusion
-    - Graph Neural Network
 
 - title: "Revisiting Vision-Language Features Adaptation and Inconsistency for Social Media Popularity Prediction"
   badge: "ACMMM 2024"
