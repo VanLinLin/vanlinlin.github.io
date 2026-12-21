@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b272008e7a2a9104a1a4272",
+    "id": "6b28786d77e19df71a9fa422",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/VGNt9LQexYk89BYQSZzai9eULg19LViX73O7HscIzIw/6b272008e7a2a9104a1a4272.json",
-    "markdown_endpoint": "https://serpapi.com/searches/VGNt9LQexYk89BYQSZzai9eULg19LViX73O7HscIzIw/6b272008e7a2a9104a1a4272.md",
-    "created_at": "2026-12-20 00:23:36 UTC",
-    "processed_at": "2026-12-20 00:23:36 UTC",
+    "json_endpoint": "https://serpapi.com/searches/wwaHVOlCDgH98RDOq9P00H4WgACiPMrTqUcFglOG6E4/6b28786d77e19df71a9fa422.json",
+    "markdown_endpoint": "https://serpapi.com/searches/wwaHVOlCDgH98RDOq9P00H4WgACiPMrTqUcFglOG6E4/6b28786d77e19df71a9fa422.md",
+    "created_at": "2026-12-21 00:53:01 UTC",
+    "processed_at": "2026-12-21 00:53:01 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/VGNt9LQexYk89BYQSZzai9eULg19LViX73O7HscIzIw/6b272008e7a2a9104a1a4272.html",
-    "total_time_taken": 2.0
+    "raw_html_file": "https://serpapi.com/searches/wwaHVOlCDgH98RDOq9P00H4WgACiPMrTqUcFglOG6E4/6b28786d77e19df71a9fa422.html",
+    "total_time_taken": 0.42
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -146,7 +146,7 @@
       "authors": "S Han, H Fan, F Kong, W Liao, C Guo, C Li, R Timofte, L Li, T Li, J Cui, ...",
       "publication": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2025",
       "cited_by": {
-        "value": 26,
+        "value": 27,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14562378443683320208",
         "serpapi_link": "https://serpapi.com/search.json?cites=14562378443683320208&engine=google_scholar&hl=en",
         "cites_id": "14562378443683320208"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 560,
-          "since_2021": 560
+          "all": 561,
+          "since_2021": 561
         }
       },
       {
@@ -357,7 +357,7 @@
       },
       {
         "year": 2026,
-        "citations": 282
+        "citations": 283
       }
     ]
   },
