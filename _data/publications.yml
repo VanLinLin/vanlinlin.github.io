@@ -21,6 +21,24 @@
 #     code:    GitHub Code 連結
 # ============================================================
 
+- title: "HistoDelta: Forecasting Serial Histology by Learning Only What Changes"
+  badge: "arXiv 2026"
+  topics: [medical]
+  selected: true
+  summary: "Registered serial histology sections are scarce and image generators predict changes that are too large and off direction; HistoDelta pretrains on 3D prostate volumes and predicts copy-anchored feature residuals in frozen CONCH tokens, achieving the lowest error with 1–2% of skin patients (0.228 / 0.243 test SS, 999/1,000 val pairs closer than copy) at 0.09 ms/pair without generating an image."
+  media: images/HistoDelta_demo.mp4
+  poster: images/HistoDelta_demo_poster.jpg
+  authors: "**Yu-Fan Lin**, Chia-Yen Lee, Yixiang Wang, [Chih-Chung Hsu](https://cchsu.info/), Yi-Chen Yeh, Lalit K. Mestha, [Xin Li](https://scholar.google.com/citations?user=gMBvzGoAAAAJ&hl=en), [Ming-Ching Chang](https://www.albany.edu/faculty/mchang2)"
+  keywords:
+    - Computational Pathology
+    - World Models
+    - Serial Histology
+  links:
+    paper: https://arxiv.org/pdf/2612.31846
+    arxiv: https://arxiv.org/abs/2612.31846
+    hf: https://huggingface.co/papers/2612.31846
+    project: https://vanlinlin.github.io/HistoDelta/
+
 - title: "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back"
   badge: "arXiv 2026"
   topics: [robotics, multimodal]
