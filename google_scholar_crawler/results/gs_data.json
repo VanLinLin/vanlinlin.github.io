@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b28786d77e19df71a9fa422",
+    "id": "6b29e7680a89f68d1feb7705",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/wwaHVOlCDgH98RDOq9P00H4WgACiPMrTqUcFglOG6E4/6b28786d77e19df71a9fa422.json",
-    "markdown_endpoint": "https://serpapi.com/searches/wwaHVOlCDgH98RDOq9P00H4WgACiPMrTqUcFglOG6E4/6b28786d77e19df71a9fa422.md",
-    "created_at": "2026-12-21 00:53:01 UTC",
-    "processed_at": "2026-12-21 00:53:01 UTC",
+    "json_endpoint": "https://serpapi.com/searches/nkzxlAnmiAFXXWBa6vZfpgsrBhI1L4Mj0FzqtgUcO0s/6b29e7680a89f68d1feb7705.json",
+    "markdown_endpoint": "https://serpapi.com/searches/nkzxlAnmiAFXXWBa6vZfpgsrBhI1L4Mj0FzqtgUcO0s/6b29e7680a89f68d1feb7705.md",
+    "created_at": "2026-12-22 02:58:48 UTC",
+    "processed_at": "2026-12-22 02:58:49 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/wwaHVOlCDgH98RDOq9P00H4WgACiPMrTqUcFglOG6E4/6b28786d77e19df71a9fa422.html",
-    "total_time_taken": 0.42
+    "raw_html_file": "https://serpapi.com/searches/nkzxlAnmiAFXXWBa6vZfpgsrBhI1L4Mj0FzqtgUcO0s/6b29e7680a89f68d1feb7705.html",
+    "total_time_taken": 1.88
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -116,7 +116,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:_kc_bZDykSQC",
       "citation_id": "ook-p6wAAAAJ:_kc_bZDykSQC",
       "authors": "J Cai, K Yang, Z Li, FA Vasluianu, R Timofte, J Li, J Shen, Z Meng, J Cao, ...",
-      "publication": "arXiv preprint arXiv:2604.10321, 2026",
+      "publication": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …, 2026",
       "cited_by": {
         "value": 39,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6238387059932871582",
@@ -210,11 +210,11 @@
       "year": "2025"
     },
     {
-      "title": "S³RNet: Sparse Spatial-Spectral Representation with Hybrid Knowledge Distillation for Efficient Hyperspectral Image Pansharpening",
+      "title": "S³RNet: Sparse Spatial-Spectral Representation with Hybrid Knowledge Distillation for Efficient Multispectral and Hyperspectral Image Fusion",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:W7OEmFMy1HYC",
       "citation_id": "ook-p6wAAAAJ:W7OEmFMy1HYC",
-      "authors": "CC Hsu, CM Lee, YF Lin, LW Kang",
-      "publication": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2026",
+      "authors": "CC Hsu, CM Lee, YF Lin, CC Ni, LW Kang",
+      "publication": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote …, 2026",
       "cited_by": {
         "value": 12,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16769234913081667924,3102822500283588834",
@@ -242,7 +242,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:MXK_kJrjxJIC",
       "citation_id": "ook-p6wAAAAJ:MXK_kJrjxJIC",
       "authors": "CM Lee, YF Lin, YJ Hsiao, JH Jiang, YL Liu, CC Hsu",
-      "publication": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026",
+      "publication": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …, 2026",
       "cited_by": {
         "value": 7,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11919147532466870372",
@@ -280,10 +280,11 @@
       "year": "2025"
     },
     {
-      "title": "Divide and Conquer: Grounding a Bleeding Areas in Gastrointestinal Image with Two-Stage Model",
+      "title": "Divide and Conquer: Grounding Bleeding Areas in Gastrointestinal Image with Two-Stage Model",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:2osOgNQ5qMEC",
       "citation_id": "ook-p6wAAAAJ:2osOgNQ5qMEC",
       "authors": "YF Lin, BC Qiu, CM Lee, CC Hsu",
+      "publication": "IEEE ICIP 2024 Auto-WCEBleedGen Challenge V2, 2024",
       "cited_by": {
         "value": 4,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6911928956960792046",
@@ -291,6 +292,20 @@
         "cites_id": "6911928956960792046"
       },
       "year": "2024"
+    },
+    {
+      "title": "GTATrack: Winner Solution to SoccerTrack 2025 with Deep-EIoU and Global Tracklet Association",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:UebtZRa9Y70C",
+      "citation_id": "ook-p6wAAAAJ:UebtZRa9Y70C",
+      "authors": "RL Jian, MC Luo, CW Huang, CM Lee, YF Lin, CC Hsu",
+      "publication": "Proceedings of the 8th International ACM Workshop on Multimedia Content …, 2025",
+      "cited_by": {
+        "value": 3,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10309457544719769368",
+        "serpapi_link": "https://serpapi.com/search.json?cites=10309457544719769368&engine=google_scholar&hl=en",
+        "cites_id": "10309457544719769368"
+      },
+      "year": "2025"
     },
     {
       "title": "Taming Domain Shift in Multi-source CT-Scan Classification via Input-Space Standardization",
@@ -303,20 +318,6 @@
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5363872418333020411",
         "serpapi_link": "https://serpapi.com/search.json?cites=5363872418333020411&engine=google_scholar&hl=en",
         "cites_id": "5363872418333020411"
-      },
-      "year": "2025"
-    },
-    {
-      "title": "GTATrack: Winner Solution to SoccerTrack 2025 with Deep-EIoU and Global Tracklet Association",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:UebtZRa9Y70C",
-      "citation_id": "ook-p6wAAAAJ:UebtZRa9Y70C",
-      "authors": "RL Jian, MC Lo, CW Huang, CM Lee, YF Lin, CC Hsu",
-      "publication": "ACMMM 2025, 2025",
-      "cited_by": {
-        "value": 3,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10309457544719769368",
-        "serpapi_link": "https://serpapi.com/search.json?cites=10309457544719769368&engine=google_scholar&hl=en",
-        "cites_id": "10309457544719769368"
       },
       "year": "2025"
     }
