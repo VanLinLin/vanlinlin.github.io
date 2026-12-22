@@ -759,6 +759,7 @@ html[data-theme="dark"] .stat-bar::after {
   margin: 0 7px 7px 0;
   font-size: 0.82rem;
   font-weight: 600;
+  vertical-align: middle;
   border-radius: 999px;
   border: 1.5px solid var(--border);
   color: var(--ink-2);
@@ -901,7 +902,12 @@ html[data-theme="dark"] .btn-pill--hf:hover { color: #0d1117; background: var(--
   color: var(--ink);
 }
 .pub-card__tags { margin-bottom: 0.5em; }
-.pub-card__links { margin-top: 0.2em; }
+.pub-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 0.2em;
+}
 
 /* topic filter */
 .topic-filter {
