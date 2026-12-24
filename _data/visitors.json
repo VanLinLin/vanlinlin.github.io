@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1833,
-  "total_display": "1,833",
+  "total_pageviews": 1840,
+  "total_display": "1,840",
   "since": "Jan 5th 2026",
-  "countries": 41,
-  "locations": 143,
-  "uniques": 976,
+  "countries": 42,
+  "locations": 144,
+  "uniques": 977,
   "top": [
     {
       "code": "TW",
@@ -268,6 +268,11 @@
       "v": 1
     },
     {
+      "c": "BG",
+      "n": "Bulgaria",
+      "v": 1
+    },
+    {
       "c": "BH",
       "n": "Bahrain",
       "v": 1
@@ -278,5 +283,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
