@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1840,
-  "total_display": "1,840",
+  "total_pageviews": 1849,
+  "total_display": "1,849",
   "since": "Jan 5th 2026",
   "countries": 42,
   "locations": 144,
-  "uniques": 977,
+  "uniques": 979,
   "top": [
     {
       "code": "TW",
@@ -35,8 +35,8 @@
       "flag": "🇦🇺",
       "name": "Australia",
       "locations": 4,
-      "visits": 86,
-      "uniques": 86
+      "visits": 87,
+      "uniques": 87
     },
     {
       "code": "PT",
@@ -90,7 +90,7 @@
     {
       "c": "AU",
       "n": "Australia",
-      "v": 86
+      "v": 87
     },
     {
       "c": "PT",
@@ -148,6 +148,11 @@
       "v": 8
     },
     {
+      "c": "IR",
+      "n": "Iran",
+      "v": 6
+    },
+    {
       "c": "TR",
       "n": "Turkey",
       "v": 6
@@ -155,11 +160,6 @@
     {
       "c": "NO",
       "n": "Norway",
-      "v": 5
-    },
-    {
-      "c": "IR",
-      "n": "Iran",
       "v": 5
     },
     {
@@ -283,5 +283,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
