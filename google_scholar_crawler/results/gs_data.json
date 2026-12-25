@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2c7f14eb46efbfdc237ba9",
+    "id": "6b2dcf7cbb85f31b221159b9",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/OIxE7CqRAF01oFMC1PE1l2euG3eZizAKlGOjMy-yW4c/6b2c7f14eb46efbfdc237ba9.json",
-    "markdown_endpoint": "https://serpapi.com/searches/OIxE7CqRAF01oFMC1PE1l2euG3eZizAKlGOjMy-yW4c/6b2c7f14eb46efbfdc237ba9.md",
-    "created_at": "2026-12-24 02:10:28 UTC",
-    "processed_at": "2026-12-24 02:10:28 UTC",
+    "json_endpoint": "https://serpapi.com/searches/9uB93sSUFFLRniQL1M9EqJdgSRLEihj3-J28MTkMFd4/6b2dcf7cbb85f31b221159b9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/9uB93sSUFFLRniQL1M9EqJdgSRLEihj3-J28MTkMFd4/6b2dcf7cbb85f31b221159b9.md",
+    "created_at": "2026-12-25 02:05:48 UTC",
+    "processed_at": "2026-12-25 02:05:48 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/OIxE7CqRAF01oFMC1PE1l2euG3eZizAKlGOjMy-yW4c/6b2c7f14eb46efbfdc237ba9.html",
-    "total_time_taken": 4.8
+    "raw_html_file": "https://serpapi.com/searches/9uB93sSUFFLRniQL1M9EqJdgSRLEihj3-J28MTkMFd4/6b2dcf7cbb85f31b221159b9.html",
+    "total_time_taken": 0.38
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -132,7 +132,7 @@
       "authors": "CH Cheng, CM Lee, WT Liao, YF Lin, YC Cheng, FE Yang, YCF Wang, ...",
       "publication": "IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2026",
       "cited_by": {
-        "value": 32,
+        "value": 33,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4649120131747553119,293946418635235173,18054841875686507267,12608264280383273224",
         "serpapi_link": "https://serpapi.com/search.json?cites=4649120131747553119%2C293946418635235173%2C18054841875686507267%2C12608264280383273224&engine=google_scholar&hl=en",
         "cites_id": "4649120131747553119,293946418635235173,18054841875686507267,12608264280383273224"
@@ -146,7 +146,7 @@
       "authors": "S Han, H Fan, F Kong, W Liao, C Guo, C Li, R Timofte, L Li, T Li, J Cui, ...",
       "publication": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2025",
       "cited_by": {
-        "value": 27,
+        "value": 28,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14562378443683320208",
         "serpapi_link": "https://serpapi.com/search.json?cites=14562378443683320208&engine=google_scholar&hl=en",
         "cites_id": "14562378443683320208"
@@ -160,7 +160,7 @@
       "authors": "B Kiefer, L Zust, J Muhovic, M Kristan, J Pers, M Tersek, U Mudenagudi, ...",
       "publication": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025",
       "cited_by": {
-        "value": 26,
+        "value": 27,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3658394587071482250,14065050833808040817",
         "serpapi_link": "https://serpapi.com/search.json?cites=3658394587071482250%2C14065050833808040817&engine=google_scholar&hl=en",
         "cites_id": "3658394587071482250,14065050833808040817"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 561,
-          "since_2021": 561
+          "all": 564,
+          "since_2021": 564
         }
       },
       {
@@ -358,7 +358,7 @@
       },
       {
         "year": 2026,
-        "citations": 283
+        "citations": 285
       }
     ]
   },
