@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1849,
-  "total_display": "1,849",
+  "total_pageviews": 1855,
+  "total_display": "1,855",
   "since": "Jan 5th 2026",
-  "countries": 42,
-  "locations": 144,
-  "uniques": 979,
+  "countries": 43,
+  "locations": 146,
+  "uniques": 982,
   "top": [
     {
       "code": "TW",
@@ -26,9 +26,9 @@
       "code": "GB",
       "flag": "🇬🇧",
       "name": "United Kingdom",
-      "locations": 8,
-      "visits": 113,
-      "uniques": 87
+      "locations": 9,
+      "visits": 114,
+      "uniques": 88
     },
     {
       "code": "AU",
@@ -85,7 +85,7 @@
     {
       "c": "GB",
       "n": "United Kingdom",
-      "v": 113
+      "v": 114
     },
     {
       "c": "AU",
@@ -135,7 +135,7 @@
     {
       "c": "CA",
       "n": "Canada",
-      "v": 8
+      "v": 9
     },
     {
       "c": "FR",
@@ -278,10 +278,15 @@
       "v": 1
     },
     {
+      "c": "AT",
+      "n": "Austria",
+      "v": 1
+    },
+    {
       "c": "DZ",
       "n": "Algeria",
       "v": 1
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
