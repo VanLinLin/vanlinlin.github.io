@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2dcf7cbb85f31b221159b9",
+    "id": "6b2f1f9925608693aa42c0a4",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/9uB93sSUFFLRniQL1M9EqJdgSRLEihj3-J28MTkMFd4/6b2dcf7cbb85f31b221159b9.json",
-    "markdown_endpoint": "https://serpapi.com/searches/9uB93sSUFFLRniQL1M9EqJdgSRLEihj3-J28MTkMFd4/6b2dcf7cbb85f31b221159b9.md",
-    "created_at": "2026-12-25 02:05:48 UTC",
-    "processed_at": "2026-12-25 02:05:48 UTC",
+    "json_endpoint": "https://serpapi.com/searches/Hxq2mNXf81mZWNzqGFHGG80s44NUl03CDbBFZSuF8NY/6b2f1f9925608693aa42c0a4.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Hxq2mNXf81mZWNzqGFHGG80s44NUl03CDbBFZSuF8NY/6b2f1f9925608693aa42c0a4.md",
+    "created_at": "2026-12-26 01:59:53 UTC",
+    "processed_at": "2026-12-26 01:59:53 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/9uB93sSUFFLRniQL1M9EqJdgSRLEihj3-J28MTkMFd4/6b2dcf7cbb85f31b221159b9.html",
-    "total_time_taken": 0.38
+    "raw_html_file": "https://serpapi.com/searches/Hxq2mNXf81mZWNzqGFHGG80s44NUl03CDbBFZSuF8NY/6b2f1f9925608693aa42c0a4.html",
+    "total_time_taken": 0.51
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "FA Vasluianu, T Seizinger, Z Zhou, Z Wu, C Chen, R Timofte, W Dong, ...",
       "publication": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …, 2025",
       "cited_by": {
-        "value": 113,
+        "value": 114,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14189750575234650542",
         "serpapi_link": "https://serpapi.com/search.json?cites=14189750575234650542&engine=google_scholar&hl=en",
         "cites_id": "14189750575234650542"
@@ -62,7 +62,7 @@
       "authors": "Y Zhang, K Zhang, Z Chen, Y Li, R Timofte, J Zhang, K Zhang, R Peng, ...",
       "publication": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2023",
       "cited_by": {
-        "value": 82,
+        "value": 90,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11054112966266623850",
         "serpapi_link": "https://serpapi.com/search.json?cites=11054112966266623850&engine=google_scholar&hl=en",
         "cites_id": "11054112966266623850"
@@ -146,7 +146,7 @@
       "authors": "S Han, H Fan, F Kong, W Liao, C Guo, C Li, R Timofte, L Li, T Li, J Cui, ...",
       "publication": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2025",
       "cited_by": {
-        "value": 28,
+        "value": 29,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14562378443683320208",
         "serpapi_link": "https://serpapi.com/search.json?cites=14562378443683320208&engine=google_scholar&hl=en",
         "cites_id": "14562378443683320208"
@@ -266,6 +266,20 @@
       "year": "2025"
     },
     {
+      "title": "NTIRE 2025 Challenge on Image Super-Resolution (x4): Methods and Results.",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:-f6ydRqryjwC",
+      "citation_id": "ook-p6wAAAAJ:-f6ydRqryjwC",
+      "authors": "Z Chen, K Liu, J Gong, J Wang, L Sun, Z Wu, R Timofte, Y Zhang, X Kong, ...",
+      "publication": "CVPR Workshops, 1525-1535, 2025",
+      "cited_by": {
+        "value": 6,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1521518760643290760",
+        "serpapi_link": "https://serpapi.com/search.json?cites=1521518760643290760&engine=google_scholar&hl=en",
+        "cites_id": "1521518760643290760"
+      },
+      "year": "2025"
+    },
+    {
       "title": "Anchoring Trends: Mitigating Social Media Popularity Prediction Drift via Feature Clustering and Expansion",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:Se3iqnhoufwC",
       "citation_id": "ook-p6wAAAAJ:Se3iqnhoufwC",
@@ -306,28 +320,14 @@
         "cites_id": "10309457544719769368"
       },
       "year": "2025"
-    },
-    {
-      "title": "Taming Domain Shift in Multi-source CT-Scan Classification via Input-Space Standardization",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ook-p6wAAAAJ&citation_for_view=ook-p6wAAAAJ:hqOjcs7Dif8C",
-      "citation_id": "ook-p6wAAAAJ:hqOjcs7Dif8C",
-      "authors": "CM Lee, BC Qiu, TY Chen, YF Lin, FY Lin, JT Tsai, IA Tsai, CC Hsu",
-      "publication": "ICCVW 2025, 2025",
-      "cited_by": {
-        "value": 3,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5363872418333020411",
-        "serpapi_link": "https://serpapi.com/search.json?cites=5363872418333020411&engine=google_scholar&hl=en",
-        "cites_id": "5363872418333020411"
-      },
-      "year": "2025"
     }
   ],
   "cited_by": {
     "table": [
       {
         "citations": {
-          "all": 564,
-          "since_2021": 564
+          "all": 580,
+          "since_2021": 580
         }
       },
       {
@@ -354,17 +354,17 @@
       },
       {
         "year": 2025,
-        "citations": 162
+        "citations": 164
       },
       {
         "year": 2026,
-        "citations": 285
+        "citations": 299
       }
     ]
   },
   "public_access": {
     "link": "https://scholar.google.com/citations?view_op=list_mandates&hl=en&user=ook-p6wAAAAJ",
-    "available": 1,
+    "available": 2,
     "not_available": 0
   },
   "co_authors": [
