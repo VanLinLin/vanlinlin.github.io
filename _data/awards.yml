@@ -21,6 +21,10 @@
   category: paper
   tier: silver
 
+- date: "2026.09"
+  text: "**4th place**, Extreme License Plate Super-Resolution (XLPSR) Challenge, IEEE International Conference on Image Processing (ICIP)."
+  category: challenge
+
 - date: "2026.05"
   text: "**Winner** (Depth Track) & **Runner-up** (Cross-Modal Track), Top-View RGB-Depth Re-ID Challenge (TVRID), International Conference on Pattern Recognition (ICPR)."
   category: challenge
