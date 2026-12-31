@@ -1,10 +1,10 @@
 {
-  "total_pageviews": 1867,
-  "total_display": "1,867",
+  "total_pageviews": 1871,
+  "total_display": "1,871",
   "since": "Jan 5th 2026",
   "countries": 43,
-  "locations": 146,
-  "uniques": 986,
+  "locations": 147,
+  "uniques": 987,
   "top": [
     {
       "code": "TW",
@@ -135,7 +135,7 @@
     {
       "c": "CA",
       "n": "Canada",
-      "v": 9
+      "v": 10
     },
     {
       "c": "FR",
@@ -288,5 +288,5 @@
       "v": 1
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
