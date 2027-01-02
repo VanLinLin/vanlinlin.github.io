@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b370de36114bd30b32e992a",
+    "id": "6b385f8f1e04eedaed722995",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/xYjRw2MeiRiHHpZCOt9Vr0jsGipm-U3QHdj9ZMWmFA8/6b370de36114bd30b32e992a.json",
-    "markdown_endpoint": "https://serpapi.com/searches/xYjRw2MeiRiHHpZCOt9Vr0jsGipm-U3QHdj9ZMWmFA8/6b370de36114bd30b32e992a.md",
-    "created_at": "2027-01-01 02:22:27 UTC",
-    "processed_at": "2027-01-01 02:22:27 UTC",
+    "json_endpoint": "https://serpapi.com/searches/bNv4z2V1exYGkeTKfBqM7kytjy16R26i71L08tHcTl0/6b385f8f1e04eedaed722995.json",
+    "markdown_endpoint": "https://serpapi.com/searches/bNv4z2V1exYGkeTKfBqM7kytjy16R26i71L08tHcTl0/6b385f8f1e04eedaed722995.md",
+    "created_at": "2027-01-02 02:23:11 UTC",
+    "processed_at": "2027-01-02 02:23:11 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=ook-p6wAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/xYjRw2MeiRiHHpZCOt9Vr0jsGipm-U3QHdj9ZMWmFA8/6b370de36114bd30b32e992a.html",
-    "total_time_taken": 0.52
+    "raw_html_file": "https://serpapi.com/searches/bNv4z2V1exYGkeTKfBqM7kytjy16R26i71L08tHcTl0/6b385f8f1e04eedaed722995.html",
+    "total_time_taken": 4.19
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -132,7 +132,7 @@
       "authors": "CH Cheng, CM Lee, WT Liao, YF Lin, YC Cheng, FE Yang, YCF Wang, ...",
       "publication": "IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2026",
       "cited_by": {
-        "value": 33,
+        "value": 34,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4649120131747553119,293946418635235173,18054841875686507267,12608264280383273224",
         "serpapi_link": "https://serpapi.com/search.json?cites=4649120131747553119%2C293946418635235173%2C18054841875686507267%2C12608264280383273224&engine=google_scholar&hl=en",
         "cites_id": "4649120131747553119,293946418635235173,18054841875686507267,12608264280383273224"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 565,
-          "since_2022": 565
+          "all": 566,
+          "since_2022": 566
         }
       },
       {
@@ -358,7 +358,7 @@
       },
       {
         "year": 2026,
-        "citations": 285
+        "citations": 286
       }
     ]
   },
